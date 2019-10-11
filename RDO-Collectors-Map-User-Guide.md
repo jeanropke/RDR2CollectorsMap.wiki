@@ -5,6 +5,7 @@ This guide will lead you through using the map, covering basic functionality.
 ### Basic Map Functionality:
 
 **In the upper right corner is the map mode select, including these options:** 
+
 ![RDO Collectors Map Dark Map Mode Map Mode Select](https://user-images.githubusercontent.com/55949253/66665106-21316400-ec4e-11e9-9b1d-f4e0b21c71b9.png)
 
 > - Default: Map with details like roads, paths and train tracks having lower opacity. ![Annotation 2019-10-11 174643 Cropped](https://user-images.githubusercontent.com/55949253/66665636-3b1f7680-ec4f-11e9-8ccd-cacedc977e44.png)
@@ -17,6 +18,7 @@ This guide will lead you through using the map, covering basic functionality.
 
 
 **In the upper left corner is the timer, showing the remaining time until daily reset and additionally a button to open the side bar menu.**
+
 ![RDO Collectors Map Dark Map Mode Timer](https://user-images.githubusercontent.com/55949253/66665128-2e4e5300-ec4e-11e9-825c-6dfa8e0eab4c.png)
 
 
