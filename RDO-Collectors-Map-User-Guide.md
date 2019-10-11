@@ -1,4 +1,5 @@
 ### _Welcome to the unofficial Red Dead Online Collectors Map!_
+_Wiki written by Rakmarok_
 
 This guide will lead you through using the map, covering basic functionality.
 
