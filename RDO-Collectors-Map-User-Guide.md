@@ -8,13 +8,16 @@ This guide will lead you through using the map, covering basic functionality.
 
 ![RDO Collectors Map Dark Map Mode Map Mode Select](https://user-images.githubusercontent.com/55949253/66665106-21316400-ec4e-11e9-9b1d-f4e0b21c71b9.png)
 
-> - Default: Map with details like roads, paths and train tracks having lower opacity. ![Annotation 2019-10-11 174643 Cropped](https://user-images.githubusercontent.com/55949253/66665636-3b1f7680-ec4f-11e9-8ccd-cacedc977e44.png)
+> - Default: Map with details like roads, paths and train tracks having lower opacity. 
+> - ![Annotation 2019-10-11 174643 Cropped](https://user-images.githubusercontent.com/55949253/66665636-3b1f7680-ec4f-11e9-8ccd-cacedc977e44.png)
 
 
-> - Detailed: Map with details like roads, paths and train tracks having standard opacity. Identical to the in-game map. This is the default. ![Annotation 2019-10-11 174337 Cropped](https://user-images.githubusercontent.com/55949253/66665509-ff84ac80-ec4e-11e9-9f45-8d62c84bd495.png)
+> - Detailed: Map with details like roads, paths and train tracks having standard opacity. Identical to the in-game map. This is the default. 
+> - ![Annotation 2019-10-11 174337 Cropped](https://user-images.githubusercontent.com/55949253/66665509-ff84ac80-ec4e-11e9-9f45-8d62c84bd495.png)
 
 
-> - Dark: Map with details like roads, paths and train tracks drawn in white, with the map background being dark gray. Great for night viewing. ![Annotation 2019-10-11 174350 Cropped](https://user-images.githubusercontent.com/55949253/66665527-07dce780-ec4f-11e9-8447-049828e26a62.png)
+> - Dark: Map with details like roads, paths and train tracks drawn in white, with the map background being dark gray. Great for night viewing. 
+> - ![Annotation 2019-10-11 174350 Cropped](https://user-images.githubusercontent.com/55949253/66665527-07dce780-ec4f-11e9-8447-049828e26a62.png)
 
 
 **In the upper left corner is the timer, showing the remaining time until daily reset and additionally a button to open the side bar menu.**
@@ -36,7 +39,7 @@ This guide will lead you through using the map, covering basic functionality.
 
 
 > - **Utilities, Search, Settings, Custom Routes & Issues**: 
-![RDO Collectors Map Side Bar Menu Utilities   Settings](https://user-images.githubusercontent.com/55949253/66666708-8cc90080-ec51-11e9-898d-1fcbf4c8c6c8.png)
+> - ![RDO Collectors Map Side Bar Menu Utilities   Settings](https://user-images.githubusercontent.com/55949253/66666708-8cc90080-ec51-11e9-898d-1fcbf4c8c6c8.png)
 
 > **Utilities**:
 
