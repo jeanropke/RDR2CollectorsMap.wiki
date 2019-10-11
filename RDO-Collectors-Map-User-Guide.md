@@ -26,6 +26,7 @@ This guide will lead you through using the map, covering basic functionality.
 
 **The side bar menu includes the following options:**
 > - **Collectibles**: 
+
 ![Annotation 2019-10-11 182857](https://user-images.githubusercontent.com/55949253/66668236-0ca49a00-ec55-11e9-83bb-d018f2650921.png)
 
 
