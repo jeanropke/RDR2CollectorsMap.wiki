@@ -7,13 +7,13 @@ This guide will lead you through using the map, covering basic functionality.
 **In the upper right corner is the map mode select, including these options:** 
 ![RDO Collectors Map Dark Map Mode Map Mode Select](https://user-images.githubusercontent.com/55949253/66665106-21316400-ec4e-11e9-9b1d-f4e0b21c71b9.png)
 
-- Default: Map with details like roads, paths and train tracks having lower opacity. ![Annotation 2019-10-11 174643 Cropped](https://user-images.githubusercontent.com/55949253/66665636-3b1f7680-ec4f-11e9-8ccd-cacedc977e44.png)
+> - Default: Map with details like roads, paths and train tracks having lower opacity. ![Annotation 2019-10-11 174643 Cropped](https://user-images.githubusercontent.com/55949253/66665636-3b1f7680-ec4f-11e9-8ccd-cacedc977e44.png)
 
 
-- Detailed: Map with details like roads, paths and train tracks having standard opacity. Identical to the in-game map. This is the default. ![Annotation 2019-10-11 174337 Cropped](https://user-images.githubusercontent.com/55949253/66665509-ff84ac80-ec4e-11e9-9f45-8d62c84bd495.png)
+> - Detailed: Map with details like roads, paths and train tracks having standard opacity. Identical to the in-game map. This is the default. ![Annotation 2019-10-11 174337 Cropped](https://user-images.githubusercontent.com/55949253/66665509-ff84ac80-ec4e-11e9-9f45-8d62c84bd495.png)
 
 
-- Dark: Map with details like roads, paths and train tracks drawn in white, with the map background being dark gray. Great for night viewing. ![Annotation 2019-10-11 174350 Cropped](https://user-images.githubusercontent.com/55949253/66665527-07dce780-ec4f-11e9-8447-049828e26a62.png)
+> - Dark: Map with details like roads, paths and train tracks drawn in white, with the map background being dark gray. Great for night viewing. ![Annotation 2019-10-11 174350 Cropped](https://user-images.githubusercontent.com/55949253/66665527-07dce780-ec4f-11e9-8447-049828e26a62.png)
 
 
 **In the upper left corner is the timer, showing the remaining time until daily reset and additionally a button to open the side bar menu.**
@@ -24,7 +24,6 @@ This guide will lead you through using the map, covering basic functionality.
 
 **The side bar menu includes the following options:**
 > - **Collectibles**: 
-
 ![Annotation 2019-10-11 182857](https://user-images.githubusercontent.com/55949253/66668236-0ca49a00-ec55-11e9-83bb-d018f2650921.png)
 
 
@@ -66,4 +65,4 @@ This guide will lead you through using the map, covering basic functionality.
 
 - `Report issues here!` will open a new tab to our GitHub project page where you can file a bug or issue report for us to look into!
 - `Return to legacy version!` will return you to the very first version of this map, without any advanced functionality. 
-- `Donate` If you want to thank Jean Ropke for his work on the map. It is highly appreciated!
+- `Donate` allows you to perform a one-time or monthly donation, if you want to thank Jean Ropke for his work on the map. It is highly appreciated!
