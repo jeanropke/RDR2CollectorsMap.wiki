@@ -4,6 +4,10 @@ _Written by Rakmarok._
 
 This guide will help you understand _when_ you can find _what_ and _where_, as well as basic understanding of all functions the map is able to perform.
 
+
+***
+
+
 ### Map Marker Colours:
 
 **Map Marker Colours**:
@@ -11,6 +15,8 @@ This guide will help you understand _when_ you can find _what_ and _where_, as w
 - Orange map markers: Map 2 collection.
 - Purple map markers: Map 3 collection.
 - Green map markers (max. 3 items): Madam Nazar's weekly collection.
+
+***
 
 ### The Collection Maps & Collection Map Change:
 
@@ -31,11 +37,14 @@ Collection maps change every day at 00:00 UTC/GMT which is:
 - 04:00pm PT/05:00pm PDT (Los Angeles, UTC -7)
 - Please note: Collectibles in-game will _immediately_ change location at this time according to the new collection map. No server change is necessary.
 
+***
+
 ### Basic Map Functionality:
 
 **In the upper right corner is the map mode select, including these options:** 
 
 ![RDO Collectors Map Dark Map Mode Map Mode Select](https://user-images.githubusercontent.com/55949253/66665106-21316400-ec4e-11e9-9b1d-f4e0b21c71b9.png)
+
 
 > Default: Map with details like roads, paths and train tracks having lower opacity.
 
@@ -56,6 +65,7 @@ Collection maps change every day at 00:00 UTC/GMT which is:
 
 ![RDO Collectors Map Dark Map Mode Timer](https://user-images.githubusercontent.com/55949253/66665128-2e4e5300-ec4e-11e9-825c-6dfa8e0eab4c.png)
 
+***
 
 ### Side Bar Menu:
 
