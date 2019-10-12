@@ -44,7 +44,7 @@ Collection maps change every day at 00:00 UTC/GMT which is:
 **In the upper right corner is the map mode select, including these options:** 
 
 ![RDO Collectors Map Dark Map Mode Map Mode Select](https://user-images.githubusercontent.com/55949253/66665106-21316400-ec4e-11e9-9b1d-f4e0b21c71b9.png)
-
+![Annotation 2019-10-12 032805](https://user-images.githubusercontent.com/55949253/66692655-caa14580-eca0-11e9-9f44-a0c7df828cfa.png)
 
 > Default: Map with details like roads, paths and train tracks having lower opacity.
 
