@@ -70,6 +70,19 @@ Collection maps change every day at 00:00 UTC/GMT which is:
 
 ![RDO Collectors Map Dark Map Mode Timer](https://user-images.githubusercontent.com/55949253/66665128-2e4e5300-ec4e-11e9-825c-6dfa8e0eab4c.png)
 
+**Marker Pop-up menu when clicked/tapped**:
+
+![Annotation 2019-10-12 172147](https://user-images.githubusercontent.com/55949253/66703653-260d1b00-ed15-11e9-97e3-5f5c6673cbaf.png)
+
+- This is the pop-up menu that appears after clicking/tapping a map marker.
+- On the top is the collectible name and next to it the current Day.
+- Underneath will be a symbol describing what tool is needed if applicable, including:
+⛏ for the shovel;
+🧲 for the metal detector.
+
+- Next to the symbol will be a short description of the precise location, if applicable.
+- `Remove/add from map` lowers the opacity of the map marker and removes it from the dynamic route, helping you to keep track of already collected items. You can add them back anytime by clicking/tapping it again.
+
 ***
 
 ### Side Bar Menu:
@@ -90,7 +103,7 @@ Collection maps change every day at 00:00 UTC/GMT which is:
 
 - The value of each set is stated at the top.
 - Clicking/tapping on an item will hide/add it from the map and cross them out here.
-- Items will also be crossed out when hiding them using the markers directly on the map.
+- This has the same effect as using `Remove/add from map` directly on the map; lowering their opacity and excluding them from the dynamic route. Click/tap again to reactivate them.
 
 > **Utilities, Search, Settings, Custom Routes & Issues**:
 
