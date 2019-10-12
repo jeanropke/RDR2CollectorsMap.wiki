@@ -2,7 +2,7 @@
 
 _Written by Rakmarok._
 
-This guide will lead you through understanding when you can find what and where, as well as basic understanding of all functions the map is able to perform.
+This guide will help you understand _when_ you can find _what_ and _where_, as well as basic understanding of all functions the map is able to perform.
 
 ### Map Marker Colours:
 
