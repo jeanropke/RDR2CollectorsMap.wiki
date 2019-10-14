@@ -11,14 +11,14 @@ This guide will help you understand _when_ you can find _what_ and _where_, as w
 ### Map Marker Colours:
 
 **Map Marker Colours**:
-- Blue map markers: Collection map 1.
-- Orange map markers: Collection map 2.
-- Purple map markers: Collection map 3.
+- Blue map markers: Map 1 collection.
+- Orange map markers: Map 2 collection.
+- Purple map markers: Map 3 collection.
 - Green map markers (max. 3 items): Madam Nazar's weekly collection.
 
 ***
 
-### The Collection Maps, Collection Map Change & Madam Nazar's Location:
+### The Collection Maps & Collection Map Change:
 
 **The collection maps**:
 - The collection maps work according to this logic:
@@ -29,12 +29,12 @@ This guide will help you understand _when_ you can find _what_ and _where_, as w
 5. Friday (Collection map 3)
 6. Saturday (Collection map 1)
 7. Sunday (Collection map 2)
-- Please note: The site will _always_ use the correct collection map automatically.
+- Please note: The `Red Dead Redemption II Collector Map` will _always_ use the correct collection map automatically.
 
 **Collection map change**:
 Collection maps change every day at 00:00 UTC/GMT which is:
-- 07:00pm EST/08:00pm EDT (New York, UTC-4)
-- 04:00pm PT/05:00pm PDT (Los Angeles, UTC-7)
+- 07:00pm EST/08:00pm EDT (New York, UTC -4)
+- 04:00pm PT/05:00pm PDT (Los Angeles, UTC -7)
 - Please note: Collectibles in-game will _immediately_ change location at this time according to the new collection map. No server change is necessary.
 
 **Madam Nazar's Location**:
@@ -50,6 +50,7 @@ Collection maps change every day at 00:00 UTC/GMT which is:
 
 ![RDO Collectors Map Dark Map Mode Map Mode Select](https://user-images.githubusercontent.com/55949253/66665106-21316400-ec4e-11e9-9b1d-f4e0b21c71b9.png)
 ![Annotation 2019-10-12 032805](https://user-images.githubusercontent.com/55949253/66692655-caa14580-eca0-11e9-9f44-a0c7df828cfa.png)
+
 
 > Default: Map with details like roads, paths and train tracks having lower opacity.
 
@@ -72,10 +73,11 @@ Collection maps change every day at 00:00 UTC/GMT which is:
 
 **Marker Pop-up menu when clicked/tapped**:
 
-![Annotation 2019-10-12 172147](https://user-images.githubusercontent.com/55949253/66703653-260d1b00-ed15-11e9-97e3-5f5c6673cbaf.png)
+![Annotation 2019-10-14 220500](https://user-images.githubusercontent.com/55949253/66779521-b773bd00-eece-11e9-8023-70276ddd267b.png)
+
 
 - This is the pop-up menu that appears after clicking/tapping a map marker.
-- On the top is the collectible name and next to it the current Day.
+- On the top is the collectible name and next to it the current collection map.
 - Underneath will be a symbol describing what tool is needed if applicable, including:
 ⛏ for the shovel;
 🧲 for the metal detector.
