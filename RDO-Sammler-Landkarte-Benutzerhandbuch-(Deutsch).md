@@ -72,7 +72,8 @@ Die Landkarte ändert sich jeden Tag um 00:00 UTC/GMT also:
 
 **Popup-Menü der Kartenmarkierungen**:
 
-![Annotation 2019-10-12 172147](https://user-images.githubusercontent.com/55949253/66703653-260d1b00-ed15-11e9-97e3-5f5c6673cbaf.png)
+![Annotation 2019-10-14 215034](https://user-images.githubusercontent.com/55949253/66779155-cb6aef00-eecd-11e9-870d-9744086baf05.png)
+
 
 - Dies ist das Popup-Menü das erscheint, sobald ihr eine der Kartenmarkierungen anklickt oder tippt.
 - Oben ist der Name des Sammelstücks und rechts daneben die aktuelle Landkarte.
@@ -89,7 +90,8 @@ Die Landkarte ändert sich jeden Tag um 00:00 UTC/GMT also:
 
 > **Sammlungen**:
 
-> ![Annotation 2019-10-11 182857](https://user-images.githubusercontent.com/55949253/66668236-0ca49a00-ec55-11e9-83bb-d018f2650921.png)
+> ![Annotation 2019-10-14 215130](https://user-images.githubusercontent.com/55949253/66779222-eccbdb00-eecd-11e9-92f5-8f26f9d70286.png)
+
 
 
 - `Alle verbergen` versteckt alle Kartenmarkierungen der nachfolgenden Sammlungen. 
@@ -99,7 +101,8 @@ Die Landkarte ändert sich jeden Tag um 00:00 UTC/GMT also:
 
 > **Sammlungen Untermenü**:
 
-> ![RDO Collectors Map Side Bar Menu Collection Details](https://user-images.githubusercontent.com/55949253/66672903-b9841480-ec5f-11e9-9e8c-8856109788fe.png)
+> ![Annotation 2019-10-14 215423](https://user-images.githubusercontent.com/55949253/66779281-ffdeab00-eecd-11e9-944f-f277d1dda6d8.png)
+
 
 - Der Wert jeder Sammlung wird oben unter dem Namen angezeigt.
 - Durch klicken/tippen auf ein Sammelstück wird der Name durchgestrichen.
@@ -107,7 +110,8 @@ Die Landkarte ändert sich jeden Tag um 00:00 UTC/GMT also:
 
 > **Werkzeuge, Suche, Einstellungen, Benutzerdefinierte Route & Fehlermeldungen**:
 
-> ![RDO Collectors Map Side Bar Menu Utilities   Settings](https://user-images.githubusercontent.com/55949253/66666708-8cc90080-ec51-11e9-898d-1fcbf4c8c6c8.png)
+> ![Annotation 2019-10-14 215543](https://user-images.githubusercontent.com/55949253/66779302-0c630380-eece-11e9-85fa-cfc38bc32acb.png)
+
 
 > **Werkzeuge**:
 
