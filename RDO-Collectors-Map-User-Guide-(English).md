@@ -11,9 +11,9 @@ This guide will help you understand _when_ you can find _what_ and _where_, as w
 ### Map Marker Colours:
 
 **Map Marker Colours**:
-- Blue map markers: Map 1 collection.
-- Orange map markers: Map 2 collection.
-- Purple map markers: Map 3 collection.
+- Blue map markers: Collection map 1.
+- Orange map markers: Collection map 2.
+- Purple map markers: Collection map 3.
 - Green map markers (max. 3 items): Madam Nazar's weekly collection.
 
 ***
