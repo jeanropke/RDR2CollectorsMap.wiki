@@ -94,8 +94,8 @@ Die Landkarte ändert sich jeden Tag um 00:00 UTC/GMT also:
 
 - `Alle verbergen` versteckt alle Kartenmarkierungen der nachfolgenden Sammlungen. 
 - `Alle anzeigen` zeigt alle Kartenmarkierungen der nachfolgenden Sammlungen an. 
-- Sammlungen werden durch einen klick/tap auf deren Namen versteckt/angezeigt.
-- Das Untermenü der Sammlungen öffnet/schließt sich durch einen klick/tap auf den Pfeil rechts.
+- Sammlungen werden durch einen klick/tipp auf deren Namen versteckt/angezeigt.
+- Das Untermenü der Sammlungen öffnet/schließt sich durch einen klick/tipp auf den Pfeil rechts.
 
 > **Sammlungen Untermenü**:
 
