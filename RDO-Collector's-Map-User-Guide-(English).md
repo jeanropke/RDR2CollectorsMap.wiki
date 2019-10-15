@@ -1,4 +1,4 @@
-### _Welcome to the unofficial Red Dead Online Collectors Map and official User Guide!_
+### _Welcome to the unofficial Red Dead Online Collector's Map and official User Guide!_
 
 _Written by Rakmarok._
 
