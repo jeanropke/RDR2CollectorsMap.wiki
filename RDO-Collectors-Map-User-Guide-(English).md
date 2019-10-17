@@ -4,6 +4,8 @@ _Written by Rakmarok._
 
 This guide will help you understand _when_ you can find _what_ and _where_, as well as basic understanding of all functions the map is able to perform.
 
+Find the map here: https://jeanropke.github.io/RDR2CollectorsMap/
+
 
 ***
 
