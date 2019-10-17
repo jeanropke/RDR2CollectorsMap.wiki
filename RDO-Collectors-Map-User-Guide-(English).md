@@ -35,14 +35,14 @@ Find the map here: https://jeanropke.github.io/RDR2CollectorsMap/
 
 **Collection map change**:
 Collection maps change every day at 00:00 UTC/GMT which is:
-- 07:00pm EST/08:00pm EDT (New York, UTC -4)
-- 04:00pm PT/05:00pm PDT (Los Angeles, UTC -7)
+- 07:00pm EST / 08:00pm EDT (New York, UTC -4)
+- 04:00pm PST / 05:00pm PDT (Los Angeles, UTC -7)
 - Please note: Collectibles in-game will _immediately_ change location at this time according to the new collection map. No server change is necessary.
 
 **Madam Nazar's Location**:
 - Madam Nazar's location changes every day at 06:00 UTC/GMT (the same time as daily challenges), which is:
-- 01:00am EST/02:00am EDT (New York, UTC-4)
-- 10:00pm PT/11:00pm PDT (Los Angeles, UTC-7)
+- 01:00am EST / 02:00am EDT (New York, UTC-4)
+- 10:00pm PST / 11:00pm PDT (Los Angeles, UTC-7)
 
 ***
 
