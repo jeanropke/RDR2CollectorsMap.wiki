@@ -4,6 +4,8 @@ _Verfasst und übersetzt von Rakmarok._
 
 Dieses Benutzerhandbuch wird euch dabei helfen zu verstehen _wann_ ihr _was_ und _wo_ findet könnt, sowohl über welche Funktionen die Karte verfügt.
 
+Die Karte findet ihr hier: https://jeanropke.github.io/RDR2CollectorsMap/
+
 
 ***
 
