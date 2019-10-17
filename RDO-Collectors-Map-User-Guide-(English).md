@@ -125,7 +125,7 @@ Collection maps change every day at 00:00 UTC/GMT which is:
 
 > **Settings**:
 
-- `Day` will change the current collection day. It is set to the correct day automatically.
+- `Collection map` will change the current collection map. It is set to the correct map automatically.
 - `Tool type` allows you to only highlight map markers that require a specific tool to collect.
 - `Language` allows you to change the language. 
 - `Enable dynamic route` will enable the most efficient route between all chosen collectibles and/or collectible sets. It will change dynamically once you add/hide markers.
