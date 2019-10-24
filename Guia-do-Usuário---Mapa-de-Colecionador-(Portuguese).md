@@ -1,6 +1,6 @@
 ### _Bem vindo ao Mapa de Colecionador não oficial do Red Dead Online e ao Guia de Usuário oficial!_
 
-_Escrito por Rakmarok. Traduzido por JeanRopke_
+_Escrito por Rakmarok. Traduzido por JeanRopke._
 
 Esse guia vai te ajudar a entender _quando_ você pode encontrar, _o que_ e _onde_, como também conhecimento básico sobre o que o mapa é capaz de fazer.
 
