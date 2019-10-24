@@ -74,7 +74,7 @@ O Dia do mapa muda todos os dias às 00:00 UTC/GMT que corresponde a:
 
 **Pop-up do Marcador quando clicado**:
 
-![Annotation 2019-10-14 220500](https://user-images.githubusercontent.com/55949253/66779521-b773bd00-eece-11e9-8023-70276ddd267b.png)
+![Annotation 2019-10-14 220500](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki/pt-br/marker%20menu%20popup.png)
 
 
 - Esse é o pop-up que aparece depois que o marcador é clicado.
@@ -93,7 +93,7 @@ O Dia do mapa muda todos os dias às 00:00 UTC/GMT que corresponde a:
 
 > **Colecionáveis**:
 
-> ![Annotation 2019-10-11 182857](https://user-images.githubusercontent.com/55949253/66668236-0ca49a00-ec55-11e9-83bb-d018f2650921.png)
+> ![Annotation 2019-10-11 182857](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki/pt-br/side%20bar%20menu.png)
 
 
 - `Esconder tudo` esconde todos os símbolos. 
@@ -103,7 +103,7 @@ O Dia do mapa muda todos os dias às 00:00 UTC/GMT que corresponde a:
 
 > **Menu suspenso de Colecionáveis**:
 
-> ![RDO Collectors Map Side Bar Menu Collection Details](https://user-images.githubusercontent.com/55949253/66672903-b9841480-ec5f-11e9-9e8c-8856109788fe.png)
+> ![RDO Collectors Map Side Bar Menu Collection Details](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki/pt-br/drop%20down%20collection%20set.png)
 
 - O valor de cada coleção fica no topo.
 - Clicar no item faz que ele seja adicionado/removido do mapa e um risco é feito sobre ele.
@@ -111,7 +111,7 @@ O Dia do mapa muda todos os dias às 00:00 UTC/GMT que corresponde a:
 
 > **Utilidades, Pesquisar, Configurações, Rotas personalizadas & Problemas**:
 
-> ![RDO Collectors Map Side Bar Menu Utilities   Settings](https://user-images.githubusercontent.com/55949253/66666708-8cc90080-ec51-11e9-898d-1fcbf4c8c6c8.png)
+> ![RDO Collectors Map Side Bar Menu Utilities   Settings](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki/pt-br/side%20bar%20menu%20others%20.png)
 
 > **Utilidades**:
 
