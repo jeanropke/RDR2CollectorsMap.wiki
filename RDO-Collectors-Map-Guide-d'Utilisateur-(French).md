@@ -1,6 +1,6 @@
 ### _Bienvenue sur la carte de collectionneur non officielle de Red Dead Online et son guide d’utilisateur officiel!_
 
-_Ecrit par Nopitch._
+_Écrit par Rakmarok. Traduit par Nopitch._
 
 Ce guide vous aidera à comprendre _Quoi_  trouver _Quand_  et  _Où_, ainsi qu’une explication simplifiée de toutes les fonctionnalitées que la carte propose.
 
