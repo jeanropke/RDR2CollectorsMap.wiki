@@ -87,3 +87,59 @@ O Dia do mapa muda todos os dias às 00:00 UTC/GMT que corresponde a:
 - `Remover/Adicionar ao mapa` diminui a opacidade do marcador e retira ele da rota dinâmica, ajudando você a saber que itens já foram coletados. Você pode recolocar eles clicando novamente.
 
 ***
+
+
+### Menu da Barra Lateral:
+
+> **Colecionáveis**:
+
+> ![Annotation 2019-10-11 182857](https://user-images.githubusercontent.com/55949253/66668236-0ca49a00-ec55-11e9-83bb-d018f2650921.png)
+
+
+- `Esconder tudo` esconde todos os símbolos. 
+- `Mostrar tudo` mostra todos os símbolos. 
+- Clicar no nome da coleção vai esconder/mostrar no mapa.
+- Clicar na seta próxima ao nome da coleção vai abrir/fechar o menu suspenso.
+
+> **Menu suspenso de Colecionáveis**:
+
+> ![RDO Collectors Map Side Bar Menu Collection Details](https://user-images.githubusercontent.com/55949253/66672903-b9841480-ec5f-11e9-9e8c-8856109788fe.png)
+
+- O valor de cada coleção fica no topo.
+- Clicar no item faz que ele seja adicionado/removido do mapa e um risco é feito sobre ele.
+- Tem o mesmo efeito se usar `Remover/Adicionar ao mapa` no mapa; reduzindo a opacidade e removendo da rota dinâmica. Clique novamente para reativar.
+
+> **Utilidades, Pesquisar, Configurações, Rotas personalizadas & Problemas**:
+
+> ![RDO Collectors Map Side Bar Menu Utilities   Settings](https://user-images.githubusercontent.com/55949253/66666708-8cc90080-ec51-11e9-898d-1fcbf4c8c6c8.png)
+
+> **Utilidades**:
+
+- `Madame Nazar` vai esconder/mostrar a localização dela.
+- `Viagem Rápida` vai esconder/mostrar todos os locais de viagem rápida.
+- `Tesouros` vai esconder/mostrar a área de busca de mapas do tesouro (que só é visto no jogo após abrir o mapa correspondente, permitindo que planeje suas rotas para incluir os mapas ao coletar itens).
+
+> **Pesquisar**:
+
+- `Pesquisar` permite pesquisar colecionáveis pelo nome. Separe os nomes com `;`. (Exemplo: ponta de flecha partida;flecha de obsidiana;"nickel" de 1792 etc.)
+
+> **Configurações**:
+
+- `Dia` vai mudar o dia atual do mapa. É configurado automaticamente para o dia certo.
+- `Ferramente` permite que seja mostrado apenas os marcadores que necessitam a ferramenta específica para ser coletado.
+- `Idioma` permite que você mude o idioma. 
+- `Ativar rotas` vai ativar a rota mais eficiente entre todos os colecionáveis escolhidos e/ou coleções. É mudado automaticamente ao adicionar/remover marcadores do mapa.
+- `Mostrar coordenadas` vai mostrar as coordenadas do clique atual na parte inferior do mapa. Ótimo para reportar problemas com locais de itens!
+- `Resetar diariamente` vai mostrar automaticamente todos os marcadores que você escondeu antes do dia mudar. Também tem a opção de resetar manualmente usando `Resetar`.
+
+> **Rotas personalizadas**:
+
+- `Importar rota` permite você importar uma rota compartilhada usando o formato correto.
+- `Exportar rota` permite exportar a rota atual com o formato correto para que outros possam usar em seus mapas.
+- `Ativar rota pers.` permite você colocar uma linha entre dois marcadores de itens. Clique em algum marcador para começar sua rota, e em seguida, clique em outro. Isso vai criar uma linha entre esses dois pontos. Para remover uma linha, clique no marcador que queira remover. Você pode usar a opção `Limpar` para deletar todas as linhas de uma vez.
+
+> **Problemas**:
+
+- `Reporte problemas/sugestões aqui` vai abrir uma nova aba do projeto no GitHub onde você pode preencher um formulário para bugs ou problemas para que possamos analisar!
+- `Voltar para versão antiga!` vai retornar para a primeira versão do mapa, sem nenhuma funcionalidade avançado. 
+- `Donate` permite que você faça uma doação única ou mensal, se você quer agradecer o Jean Ropke pelo trabalho no mapa. É muito apreciado!
