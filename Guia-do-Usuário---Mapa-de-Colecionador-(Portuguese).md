@@ -13,9 +13,9 @@ Você pode encontrar o mapa aqui: https://jeanropke.github.io/RDR2CollectorsMap/
 ### Cores dos Marcadores:
 
 **Cores dos Marcadores:**:
-- Marcadores azuis: Dia 1.
-- Marcadores laranjas: Dia 2.
-- Marcadores roxos: Dia 3.
+- Marcadores azuis: Ciclo 1.
+- Marcadores laranjas: Ciclo 2.
+- Marcadores roxos: Ciclo 3.
 - Marcadores verdes (máx. 3 itens): Lista dos Colecionáveis Semanais da Madame Nazar.
 
 ***
@@ -24,20 +24,20 @@ Você pode encontrar o mapa aqui: https://jeanropke.github.io/RDR2CollectorsMap/
 
 **The collection maps**:
 - The collection maps work according to this logic:
-1. Segunda-feira (Dia 3)
-2. Terça-feira (Dia 1)
-3. Quarta-feira (Dia 2)
-4. Quinta-feira (Dia 1)
-5. Sexta-feira (Dia 3)
-6. Sábado (Dia 1)
-7. Doming (Dia 2)
-- Nota: O `Mapa de Colecionador do Red Dead Redemption II` _sempre_ vai atualizar para o dia correto automaticamente.
+1. Segunda-feira (Ciclo 3)
+2. Terça-feira (Ciclo 1)
+3. Quarta-feira (Ciclo 2)
+4. Quinta-feira (Ciclo 1)
+5. Sexta-feira (Ciclo 3)
+6. Sábado (Ciclo 1)
+7. Doming (Ciclo 2)
+- Nota: O `Mapa de Colecionador do Red Dead Redemption II` _sempre_ vai atualizar para o ciclo correto automaticamente.
 
-**Mudança do Dia**:
-O Dia do mapa muda todos os dias às 00:00 UTC/GMT que corresponde a:
+**Mudança do Ciclo**:
+O Ciclo do mapa muda todos os dias às 00:00 UTC/GMT que corresponde a:
 - 21:00 BRT (Brasília, UTC -3)
 - 01:00 WEST (Lisboa, UTC +1)
-- Nota: Os colecionáveis irão mudar _imediatamente_ de localização assim que a coleção mudar para o novo dia. Não precisa mudar de servidor.
+- Nota: Os colecionáveis irão mudar _imediatamente_ de localização assim que a coleção mudar para o novo ciclo. Não precisa mudar de servidor.
 
 **Localização da Madame Nazar**:
 - A localização da Madame Nazar ocorre às 06:00 UTC/GMT (a mesma hora que os Desafios Diários mudam), que é:
@@ -68,7 +68,7 @@ O Dia do mapa muda todos os dias às 00:00 UTC/GMT que corresponde a:
 > ![Annotation 2019-10-11 174350 Cropped](https://user-images.githubusercontent.com/55949253/66665527-07dce780-ec4f-11e9-8447-049828e26a62.png)
 
 
-**No canto superior esquerdo, está o cronômetro, mostrando o tempo restante até a mudança de dia; próximo a ele está o botão que abre o menu da barra lateral.**
+**No canto superior esquerdo, está o cronômetro, mostrando o tempo restante até a mudança de ciclo; próximo a ele está o botão que abre o menu da barra lateral.**
 
 ![RDO Collectors Map Dark Map Mode Timer](https://user-images.githubusercontent.com/55949253/66665128-2e4e5300-ec4e-11e9-825c-6dfa8e0eab4c.png)
 
@@ -78,7 +78,7 @@ O Dia do mapa muda todos os dias às 00:00 UTC/GMT que corresponde a:
 
 
 - Esse é o pop-up que aparece depois que o marcador é clicado.
-- No topo fica o nome do colecionável e o dia que o mapa está usando.
+- No topo fica o nome do colecionável e o ciclo que o mapa está usando.
 - Abaixo vai aparecer um símbolo que representa a ferramenta para coletar se necessário, que pode ser:
 ⛏ para a pá;
 🧲 para o detector de metal.
@@ -125,12 +125,12 @@ O Dia do mapa muda todos os dias às 00:00 UTC/GMT que corresponde a:
 
 > **Configurações**:
 
-- `Dia` vai mudar o dia atual do mapa. É configurado automaticamente para o dia certo.
+- `Ciclo` vai mudar o ciclo atual do mapa. É configurado automaticamente para o ciclo certo.
 - `Ferramente` permite que seja mostrado apenas os marcadores que necessitam a ferramenta específica para ser coletado.
 - `Idioma` permite que você mude o idioma. 
 - `Ativar rotas` vai ativar a rota mais eficiente entre todos os colecionáveis escolhidos e/ou coleções. É mudado automaticamente ao adicionar/remover marcadores do mapa.
 - `Mostrar coordenadas` vai mostrar as coordenadas do clique atual na parte inferior do mapa. Ótimo para reportar problemas com locais de itens!
-- `Resetar diariamente` vai mostrar automaticamente todos os marcadores que você escondeu antes do dia mudar. Também tem a opção de resetar manualmente usando `Resetar`.
+- `Resetar diariamente` vai mostrar automaticamente todos os marcadores que você escondeu antes do ciclo mudar. Também tem a opção de resetar manualmente usando `Resetar`.
 
 > **Rotas personalizadas**:
 
