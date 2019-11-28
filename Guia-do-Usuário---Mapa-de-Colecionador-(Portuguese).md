@@ -20,18 +20,18 @@ Você pode encontrar o mapa aqui: https://jeanropke.github.io/RDR2CollectorsMap/
 
 ***
 
-### The Collection Maps & Collection Map Change:
+### Os Ciclos & Mudança de Ciclo:
 
-**The collection maps**:
-- The collection maps work according to this logic:
+**Os ciclos**:
+- Os cicloes funcionam de acordo com essa lógica:
 1. Segunda-feira (Ciclo 3)
 2. Terça-feira (Ciclo 1)
 3. Quarta-feira (Ciclo 2)
 4. Quinta-feira (Ciclo 1)
 5. Sexta-feira (Ciclo 3)
 6. Sábado (Ciclo 1)
-7. Doming (Ciclo 2)
-- Nota: O `Mapa de Colecionador do Red Dead Redemption II` _sempre_ vai atualizar para o ciclo correto automaticamente.
+7. Dominog (Ciclo 2)
+- Nota: O `Mapa de Colecionador do Red Dead Online` _sempre_ vai atualizar para o ciclo correto automaticamente.
 
 **Mudança do Ciclo**:
 O Ciclo do mapa muda todos os dias às 00:00 UTC/GMT que corresponde a:
