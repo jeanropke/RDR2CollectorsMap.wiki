@@ -1,6 +1,6 @@
 ### _Welcome to the unofficial Red Dead Online Collector's Map and official User Guide!_
 
-_Written by Rakmarok._
+_Written by Rakmarok, updated by Senexis._
 
 This guide will help you understand _when_ you can find _what_ and _where_, as well as basic understanding of all functions the map is able to perform.
 
@@ -13,28 +13,24 @@ Find the map here: https://jeanropke.github.io/RDR2CollectorsMap/
 ### Map Marker Colours:
 
 **Map Marker Colours**:
-- Blue map markers: Map 1 collection.
-- Orange map markers: Map 2 collection.
-- Purple map markers: Map 3 collection.
-- Green map markers (max. 3 items): Madam Nazar's weekly collection.
+- Light blue map markers: Cycle 1 collection.
+- Orange map markers: Cycle 2 collection.
+- Pink map markers: Cycle 3 collection.
+- Purple map markers: Cycle 4 collection.
+- Red map markers: Cycle 5 collection.
+- Dark blue map markers: Cycle 6 collection.
+- Green map markers (2 or 3 items): Madam Nazar's weekly collection.
 
 ***
 
-### The Collection Maps & Collection Map Change:
+### The Collection Cycles & Collection Cycle Change:
 
-**The collection maps**:
-- The collection maps work according to this logic:
-1. Monday (Collection map 3)
-2. Tuesday (Collection map 1)
-3. Wednesday (Collection map 2)
-4. Thursday (Collection map 1)
-5. Friday (Collection map 3)
-6. Saturday (Collection map 1)
-7. Sunday (Collection map 2)
-- Please note: The `Red Dead Redemption II Collector Map` will _always_ use the correct collection map automatically.
+**The collection cycles**:
+- Since the moonshiner update, Rockstar made the pattern in which the collection cycles appear semi-random. At this time, we don't know the pattern yet for all collectible cycles. Keep an eye on this wiki since it will be update once we know more.
+- Because of this change, it will usually take around half an hour for us to manually update the map to the latest cycles.
 
-**Collection map change**:
-Collection maps change every day at 00:00 UTC/GMT which is:
+**Collection cycle change**:
+Collection cycles change every day at 00:00 UTC/GMT which is:
 - 07:00pm EST / 08:00pm EDT (New York, UTC -4)
 - 04:00pm PST / 05:00pm PDT (Los Angeles, UTC -7)
 - Please note: Collectibles in-game will _immediately_ change location at this time according to the new collection map. No server change is necessary.
