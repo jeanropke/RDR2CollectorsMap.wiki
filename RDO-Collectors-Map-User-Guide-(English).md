@@ -1,18 +1,16 @@
 ### _Welcome to the unofficial Red Dead Online Collector's Map and official User Guide!_
 
-_Written by Rakmarok, updated by Senexis._
+_Written by Rakmarok, updated by Senexis (2020.01.06) and Michal__d (2020.07.18)_
 
 This guide will help you understand _when_ you can find _what_ and _where_, as well as basic understanding of all functions the map is able to perform.
 
-Find the map here: https://jeanropke.github.io/RDR2CollectorsMap/
+**Find the map here: https://jeanropke.github.io/RDR2CollectorsMap/**
 
 
 ***
 
-
 ### Map Marker Colours:
 
-**Map Marker Colours**:
 - Light blue map markers: Cycle 1 collection.
 - Orange map markers: Cycle 2 collection.
 - Pink map markers: Cycle 3 collection.
@@ -23,17 +21,30 @@ Find the map here: https://jeanropke.github.io/RDR2CollectorsMap/
 
 ***
 
-### The Collection Cycles & Collection Cycle Change:
+**Special markers**:
 
-**The collection cycles**:
-- Since the moonshiner update, Rockstar made the pattern in which the collection cycles appear semi-random. At this time, we don't know the pattern yet for all collectible cycles. Keep an eye on this wiki since it will be update once we know more.
-- Because of this change, it will usually take around half an hour for us to manually update the map to the latest cycles.
+Some markers has different indicators in right top corner.
+- ˄ - indicates item high above the ground (mostly towers).
+- ˅ - indicates item under the ground (mines and caves).
+- clock symbol - indicates night flowers (only available to pick up at night) - this markers also glows on white when flowers are active.
+- red cross - indicates bugged item.
+
+![marker up](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki-en/Marker-above.jpg)
+![marker down](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki-en/marker-v.jpg)
+![marker down](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki-en/Nigh-flower.jpg)
+![marker down](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki-en/Bugged-item.jpg)
+
+***
+
+### The collection cycles & Collection cycle change time:
 
 **Collection cycle change**:
+- Since the moonshiner update, Rockstar made the pattern in which the collection cycles appear semi-random.
+
 Collection cycles change every day at 00:00 UTC/GMT which is:
 - 07:00pm EST / 08:00pm EDT (New York, UTC -4)
 - 04:00pm PST / 05:00pm PDT (Los Angeles, UTC -7)
-- Please note: Collectibles in-game will _immediately_ change location at this time according to the new collection map. No server change is necessary.
+- Please note: Collectibles in-game will _immediately_ change location at this time according to the new collection map. No server change is necessary. (Some items can remain on the map if you are close to them)
 
 **Madam Nazar's Location**:
 - Madam Nazar's location changes every day at 06:00 UTC/GMT (the same time as daily challenges), which is:
@@ -44,10 +55,10 @@ Collection cycles change every day at 00:00 UTC/GMT which is:
 
 ### Basic Map Functionality:
 
-**In the upper right corner is the map mode select, including these options:** 
+**In the upper right corner is the map mode select, including these options:**
 
-![RDO Collectors Map Dark Map Mode Map Mode Select](https://user-images.githubusercontent.com/55949253/66665106-21316400-ec4e-11e9-9b1d-f4e0b21c71b9.png)
-![Annotation 2019-10-12 032805](https://user-images.githubusercontent.com/55949253/66692655-caa14580-eca0-11e9-9f44-a0c7df828cfa.png)
+![Black-map-layer](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki-en/Layers.jpg)
+![All-layers](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki-en/Map-all-layers.png)
 
 
 > Default: Map with details like roads, paths and train tracks having lower opacity.
@@ -55,7 +66,7 @@ Collection cycles change every day at 00:00 UTC/GMT which is:
 > ![Annotation 2019-10-11 174643 Cropped](https://user-images.githubusercontent.com/55949253/66665636-3b1f7680-ec4f-11e9-8ccd-cacedc977e44.png)
 
 
-> Detailed: Map with details like roads, paths and train tracks having standard opacity. Identical to the in-game map. This is the default. 
+> Detailed: Map with details like roads, paths and train tracks having standard opacity. Identical to the in-game map. This is the default.
 
 > ![Annotation 2019-10-11 174337 Cropped](https://user-images.githubusercontent.com/55949253/66665509-ff84ac80-ec4e-11e9-9f45-8d62c84bd495.png)
 
@@ -64,78 +75,202 @@ Collection cycles change every day at 00:00 UTC/GMT which is:
 
 > ![Annotation 2019-10-11 174350 Cropped](https://user-images.githubusercontent.com/55949253/66665527-07dce780-ec4f-11e9-8447-049828e26a62.png)
 
+> Black: Map with details like roads, paths and train tracks drawn in white with high contrast. Great for night viewing.
 
-**In the upper left corner is the timer, showing the remaining time until daily reset; next to it is the button that opens the side bar menu.**
+> ![black-map](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki-en/Black-map-layer.jpg)
 
-![RDO Collectors Map Dark Map Mode Timer](https://user-images.githubusercontent.com/55949253/66665128-2e4e5300-ec4e-11e9-825c-6dfa8e0eab4c.png)
 
-**Marker Pop-up menu when clicked/tapped**:
+***
 
-![Annotation 2019-10-14 220500](https://user-images.githubusercontent.com/55949253/66779521-b773bd00-eece-11e9-8023-70276ddd267b.png)
+**In the upper left corner is the timer, showing the remaining time until daily reset. Clicking on the timer switch between timer / game clock / amount of collected items / % of collected items**
+(on the right side of each counter is sun / moon that indicates if in game is already day or night)
+
+`[>]` button opens map menu.
+
+![Timer](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki-en/Timer.png)
+
+***
+
+> **Marker Pop-up menu when clicked/tapped**:
+
+> ![Marker popup](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki-en/Marker-popup.png)
 
 
 - This is the pop-up menu that appears after clicking/tapping a map marker.
-- On the top is the collectible name and next to it the current collection map.
-- Underneath will be a symbol describing what tool is needed if applicable, including:
-⛏ for the shovel;
-🧲 for the metal detector.
-
-- Next to the symbol will be a short description of the precise location, if applicable.
+- On the top is the collectible name and next to it the current cycle umber.
+- Under the item name is a short description of the precise location, if applicable.
+- `Copy marker link` allows you to copy marker url. If you paste this url to the browser, map automatically show your corresponding marker.
+- `Video` link to the video where you can see exact item location.
+- `Mark as important` allows you to highlight item on the map and in menu.
+- Underneath will be tool image that is needed if applicable (shovel or metal detector).
 - `Remove/add from map` lowers the opacity of the map marker and removes it from the dynamic route, helping you to keep track of already collected items. You can add them back anytime by clicking/tapping it again.
 
 ***
 
-### Side Bar Menu:
+## Side Bar Menu:
 
-> **Collectibles**:
+**Collectibles**:
 
-> ![Annotation 2019-10-11 182857](https://user-images.githubusercontent.com/55949253/66668236-0ca49a00-ec55-11e9-83bb-d018f2650921.png)
+- Date of the last map update (note that it is UTC time).
+- Amount of collected items (for current day).
+- Value of all collected items and sets (counter automatically indicates full sets) (this value does not contain weekly set price).
 
 
-- `Hide all` hides all symbols. 
-- `Show all` shows all symbols. 
+> ![Menu big](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki-en/Side-bar-header.png)
+
+***
+<br>
+
+> **Weekly set**:
+- Shows you 3 items you can sell to Madam Nazar at a special price:
+
+> ![Weekly set](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki-en/Weekly-set.png)
+
+***
+<br>
+
+> ![Menu-big](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki-en/Menu-big.png)
+
+- `Hide all` hides all markers.
+- `Show all` shows all markers.
 - Clicking/tapping on a set name will hide/show it from the map.
 - Clicking/tapping the arrow next to set name will open/close the drop down menu.
+- Hover over on any setting (long press on mobile) to see help in menu.
+- Menu warnings:
+  - Yellow exclamation mark indicates that this set is in the same cycle as yesterday. (In this case is 24 hours delay to pick up item again).
+  - Red highlight indicates that at least one item in this set is unable to pick up in this cycle.
+***
+<br>
 
 > **Collectibles drop down menu**:
 
-> ![RDO Collectors Map Side Bar Menu Collection Details](https://user-images.githubusercontent.com/55949253/66672903-b9841480-ec5f-11e9-9e8c-8856109788fe.png)
+> ![Dropdown-menu](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki-en/Dropdown-menu.png)
 
-- The value of each set is stated at the top.
+- At the top are amount of collected/ disabled items, value of each set, and reset button.
+  - `Reset` button make all items from this set opaque on the map and in menu.
 - Clicking/tapping on an item will hide/add it from the map and cross them out here.
 - This has the same effect as using `Remove/add from map` directly on the map; lowering their opacity and excluding them from the dynamic route. Click/tap again to reactivate them.
+- Right-clicking on the item (long press on mobile) will mark it as important.
 
-> **Utilities, Search, Settings, Custom Routes & Issues**:
+Some items may be marked on light green or red color. Green color indicates item belonging to the Madam Nazar weekly collection. Red color indicates bugged item, impossible to pick up.
 
-> ![RDO Collectors Map Side Bar Menu Utilities   Settings](https://user-images.githubusercontent.com/55949253/66666708-8cc90080-ec51-11e9-898d-1fcbf4c8c6c8.png)
 
 > **Utilities**:
 
 - `Madam Nazar` will hide/show her daily location on the map.
 - `Fast Travel` will hide/show all fast travel points on the map.
+- `User pins` will hide/show all your custom markers.
+- `Random Encounters` open RDO map.
 - `Treasure Maps` will hide/show the search area of a treasure map (which is only seen in-game after activating the corresponding map, allowing you to plan your routes to include maps while collecting items).
 
 > **Search**:
 
 - `Search` allows you to search collectibles by name. Separate items by `;`. (Example: flint arrowhead;obsidian arrowhead;ivory hairpin etc.)
+  - X on the right side allows you to clear search bar.
+  - 2 papers icon allows you to copy url address with your search query sting.
 
 > **Settings**:
 
-- `Collection map` will change the current collection map. It is set to the correct map automatically.
-- `Tool type` allows you to only highlight map markers that require a specific tool to collect.
-- `Language` allows you to change the language. 
-- `Enable dynamic route` will enable the most efficient route between all chosen collectibles and/or collectible sets. It will change dynamically once you add/hide markers.
+- `Language` allows you to change map language. (Help us by translating on Crowdin: https://crowdin.com/project/rdr2collectorsmap)
+- `Tool type` allows you to only show map markers that require a specific tool or tool set to collect the item.
+- `Reset markers daily` will automatically show all markers you hid before the daily reset. It also includes an option to show them manually, using `Reset`. All markers reset at 00:00 UTC.
+- `Reset markers now` allows you to reset all markers manually.
+- `Clear important markers` allows you to remove highlight from all important markers.
+- `Show free roam events` allows you to enable popups with upcoming events (Role and general).
+- `Create pin on click` allows you to create your own pin on clicked position.
+- `Enable pin editing` allows you to edit your custom pins (change position, name, description, icon).
+- `Create pin now` allows you to create your custom pin on the center of the map.
+- `Enable inventory` allows you to enable inventory to track progress of collecting multiple items/sets.
+- `Show ...` all of this options allows you to show more map settings in menu.
+- `Reload the map now` allows you to refresh the website (load all settings and markers again).
+- `Reset all settings` allows you to remove all saved data like cookies & localStorage data. (it removes all your progress, saved settings in menu, marker states) Warning - this operation can not be undone!
+
+> **Customization**:
+
+- `Overlay opacity` allows you to change default opacity of building interiors, caves...
+- `Marker size` allows you to set your custom marker size (useful with high DPI or small screens).
+- `Marker opacity` allows you to set your custom default opacity for the marker (disabled items will have 1/3 of base opacity).
+- `Item marker colors` allows you to set different color variations for the markers:
+  - `By cycle` - marker colors depends on cycle,
+  - `By category` - marker colors depends on marker category,
+  - `Auto orange/ darkblue` - marker colors depends on map mode (light/ dark),
+  - Other colors allows you to set all markers in one color (except weekly set items),
+- `Marker cluster` allows you to move a bit markers that are very close each other and hard to click.
+- `Markers shadows enabled` allows you to enable/ disable marker shadow. (It may increase map performance on slower PCs).
+- `Marker popups enabled` allows you to decide if clicking on the marker will hide it or open the popup. (Right clicking on the marker will always hide it)
+- `Sort items alphabetically` allows you to sort items same as in game menu order or alphabetically.
+- `Double click to zoom in` allows you to zoom double clicking in any place on the map. Useful with touch screens.
+- `Clock in 24-hours format` allows you to change format of displayed game time.
+- `Show help on hover` open/ hide popup with help on the bottom of menu.
+- `Enable manual cycle input` allows you to set your custom cycle for each item category (it is not necessary, map is updated automatically)
 - `Show coordinates on click` will show the coordinates of your current click point on the bottom of the map. Great for reporting items or correcting their positions!
-- `Reset markers daily` will automatically show all markers you hid before the daily reset. It also includes an option to show them manually, using `Reset`.
+
+
+> **Inventory**: (Available after click `Enable inventory` in `Customization` tab):
+
+- `Enable inventory in popups` allows you to manage your inventory from marker popup.
+- `Toggling menu items updates inventory` clicking the item in menu will add/ remove item from the inventory.
+- `Collection reset updates inventory` allows you to set if collection reset button affects the amount of items in your inventory. (not recommended - use button `Sell`)
+- `Automatically enable sold items` after use `Sell` button it automatically shows again on the map all items with amount of 0 in your inventory.
+- `Item stack size` allows you to set your custom items stack size. (max inventory size)
+- `Flowers soft stack size` allows you to set your custom stack size only for flowers independent from `Item stack size`.
+- `Reset inventory daily` resets your inventory at 00:00 UTC when cycles change.
+- `Enable advanced inventory options` allows you to enable more options (in every submenu) to easier manage your inventory.
+  - `Disable collected` (in category submenu) hide from map all items that you already have in your inventory.
+  - `Collect all` (in category submenu) allows you to increase amount of the whole set items by 1.
+- `Clear inventory` set amount of all items in your inventory to 0 (it dos not affect disabled items - to make all markers opaque on map again use `Reset markers now` option).
+- `Highlight low amount items` highlight the lowest amount of items in each set, depends on average amount of the rest items in this set.
+  - `Highlight style` allows you to set highlight style on 'animated blinking' or 'static' stroke around the marker.
+
+> **Route generator**:
+
+- `Use path finder` allows you to switch between two different route generators - basic route generator and pathfinder (advanced)
+
+  **Basic & Pathfinder**
+  - `Generate route on page visit` generates the route immediately when map will be loaded.
+  - `Ignore collected items` allows you to generate route only between enabled items.
+  - `Only items marked as important` allows you to generate route only between items marked as important (right-click on item in menu, or `Mark as important` in marker popup).
+  - `Automatically update route` updates the route when anything change.
+  - `Maximum line length` (def. 25) allows you to chose max route length between the items. If you set it too low route will not include all items, when you set it to high route will be not optimal.
+  - `Route starts at` and you to set indicative beginning of the route.
+  - `... preference` allows you to set your preference of using fast travels and railroads.
+
+
+> **Import/ Export**:
+
+- `Settings` allows you to export all your data to the .json file and for example import it on another PC. (this contains all map, menu and inventory settings).
+To export settings click `Export` button and save file on your PC.
+To import settings first chose .json file from your PC and then click `Import` button. This will reload the map and apply all settings.
+- `User Pins` allows you to import/ export your custom pins. (same method as with settings ↑ ).
 
 > **Custom Routes**:
 
+- `Enable custom route` enables you to place a custom route line between collectible markers. Click the start of your route first, and then any marker you want to route to. This will create a line between those two points. To delete the line, click the last clicked marker again. You can also use `Clear custom route` to delete all placed lines at once. (Route is saved between the sessions and deleted automatically on day change)
 - `Import route` enables you to import a shared route using the correct format.
-- `Export route` enables you to export your currently created custom route in the correct format for others to copy into their own map.
-- `Enable custom route` enables you to place a custom route line between collectible markers. Click the start of your route first, and then any marker you want to route to. This will create a line between those two points. To delete the line, click the last clicked marker again. You can also use `Clear` to delete all placed lines at once.
+- `Export route` enables you to export your currently created custom route.
 
-> **Issues**:
+> **Links/ Information**:
 
-- `Report issues here!` will open a new tab to our GitHub project page where you can file a bug or issue report for us to look into!
-- `Return to legacy version!` will return you to the very first version of this map, without any advanced functionality. 
-- `Donate` allows you to perform a one-time or monthly donation, if you want to thank Jean Ropke for his work on the map. It is highly appreciated!
+- `RDO Map` opens the 2nd map with random events, animals, plants, and other useful things in Red Dead Online.
+- `Read this map wiki` opens this wiki site.
+- `Report issues here!` will open a new tab to our GitHub project page where you can file a bug or issue report for us to look into! (You can also report bugs and contribute to the map on our Discord: https://discord.gg/eRPCBDy)
+- `Donate` allows you to perform a one-time or monthly donation, if you want to thank Jean Röpke for his work on the map. It is highly appreciated!
+
+<br>
+
+***
+
+<br>
+
+> **Other useful map features**:
+- Right-clicking on the marker will automatically disable marker from the map.
+- Right-clicking on the item in menu will mark this item as important.
+- Clicking the timer in left top corner switch between timer/ clock in game/ amount of collected items/ % of collected items.
+- Map can show you that collection is in te same cycle as yesterday (yellow exclamation mark on the right side of the set name) - In this case is 24 hours delay before you can pick up this item again.
+- Map shows you sets that you can't complete today due to game bug. Indicates it by highlighting item category and particular bugged item on red in menu. Also bugged items has big red cross on the marker.
+
+> ![Dropdown-menu](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki-en/Bugged-coins.png)
+
+- Map shows you when night flowers are active. Indicates it by white glow around the marker.
+
+> ![Dropdown-menu](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki-en/night-flowers.png)
