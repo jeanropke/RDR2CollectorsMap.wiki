@@ -252,6 +252,8 @@ Some items may be marked on light green or red color. Green color indicates item
 > ![Inventory-menu](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki/en/Inventory-popup.png)
 
 You can easily manage your inventory from menu using `+` and `-` buttons, and also if you have turned on `Enable inventory in popups` from marker popup using `↑` and `↓`.
+  - `Sell` button decrease amount of each item from this set in your inventory by 1.
+
 
 > **Route generator**:
 
