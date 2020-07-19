@@ -17,7 +17,9 @@ This guide will help you understand _when_ you can find _what_ and _where_, as w
 - Purple map markers: Cycle 4 collection.
 - Red map markers: Cycle 5 collection.
 - Dark blue map markers: Cycle 6 collection.
+- Grey map markers: Random item markers.
 - Green map markers (2 or 3 items): Madam Nazar's weekly collection.
+- Light red markers: markers in unknown cycle & Madam Nazar marker.
 
 ***
 
@@ -29,10 +31,10 @@ Some markers has different indicators in right top corner.
 - clock symbol - indicates night flowers (only available to pick up at night) - this markers also glows on white when flowers are active.
 - red cross - indicates bugged item.
 
-![marker up](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki-en/Marker-above.jpg)
-![marker down](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki-en/marker-v.jpg)
-![marker down](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki-en/Nigh-flower.jpg)
-![marker down](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki-en/Bugged-item.jpg)
+![marker up](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki/en/Marker-above.jpg)
+![marker down](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki/en/marker-v.jpg)
+![marker down](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki/en/Nigh-flower.jpg)
+![marker down](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki/en/Bugged-item.jpg)
 
 ***
 
@@ -57,8 +59,8 @@ Collection cycles change every day at 00:00 UTC/GMT which is:
 
 **In the upper right corner is the map mode select, including these options:**
 
-![Black-map-layer](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki-en/Layers.jpg)
-![All-layers](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki-en/Map-all-layers.png)
+![Black-map-layer](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki/en/Layers.jpg)
+![All-layers](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki/en/Map-all-layers.png)
 
 
 > Default: Map with details like roads, paths and train tracks having lower opacity.
@@ -77,23 +79,38 @@ Collection cycles change every day at 00:00 UTC/GMT which is:
 
 > Black: Map with details like roads, paths and train tracks drawn in white with high contrast. Great for night viewing.
 
-> ![black-map](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki-en/Black-map-layer.jpg)
+> ![black-map](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki/en/Black-map-layer.jpg)
 
 
 ***
 
-**In the upper left corner is the timer, showing the remaining time until daily reset. Clicking on the timer switch between timer / game clock / amount of collected items / % of collected items**
+**In the upper left corner is the timer, showing the remaining time until daily reset.**
 (on the right side of each counter is sun / moon that indicates if in game is already day or night)
 
 `[>]` button opens map menu.
 
-![Timer](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki-en/Timer.png)
+**Clicking on the timer** switch between timer:
+
+![Timer](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki/en/Timer.png)
+
+game clock:
+
+![Game clock 12](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki/en/clock-12.jpg)
+![Game clock 24](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki/en/clock-24.jpg)
+
+amount of collected items:
+
+![counter-collected](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki/en/counter-collected.jpg)
+
+percent of collected items:
+
+![counter-collected](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki/en/counter-percent.jpg)
 
 ***
 
 > **Marker Pop-up menu when clicked/tapped**:
 
-> ![Marker popup](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki-en/Marker-popup.png)
+> ![Marker popup](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki/en/Marker-popup.png)
 
 
 - This is the pop-up menu that appears after clicking/tapping a map marker.
@@ -102,7 +119,9 @@ Collection cycles change every day at 00:00 UTC/GMT which is:
 - `Copy marker link` allows you to copy marker url. If you paste this url to the browser, map automatically show your corresponding marker.
 - `Video` link to the video where you can see exact item location.
 - `Mark as important` allows you to highlight item on the map and in menu.
-- Underneath will be tool image that is needed if applicable (shovel or metal detector).
+- Underneath will be tool image that is needed if applicable:
+  - ![shovel](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/shovel.png) - shovel,
+  - ![metal-detector](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/magnet.png) - metal detector,
 - `Remove/add from map` lowers the opacity of the map marker and removes it from the dynamic route, helping you to keep track of already collected items. You can add them back anytime by clicking/tapping it again.
 
 ***
@@ -116,7 +135,7 @@ Collection cycles change every day at 00:00 UTC/GMT which is:
 - Value of all collected items and sets (counter automatically indicates full sets) (this value does not contain weekly set price).
 
 
-> ![Menu big](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki-en/Side-bar-header.png)
+> ![Menu big](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki/en/Side-bar-header.png)
 
 ***
 <br>
@@ -124,12 +143,18 @@ Collection cycles change every day at 00:00 UTC/GMT which is:
 > **Weekly set**:
 - Shows you 3 items you can sell to Madam Nazar at a special price:
 
-> ![Weekly set](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki-en/Weekly-set.png)
+On top of the menu:
+> ![Weekly set](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki/en/Weekly-set.png)
+
+Inside the relevant item category:
+
+> ![Weekly set menu](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki/en/weekly-set-menu.png)
+
 
 ***
 <br>
 
-> ![Menu-big](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki-en/Menu-big.png)
+> ![Menu-big](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki/en/Menu-big.png)
 
 - `Hide all` hides all markers.
 - `Show all` shows all markers.
@@ -140,11 +165,10 @@ Collection cycles change every day at 00:00 UTC/GMT which is:
   - Yellow exclamation mark indicates that this set is in the same cycle as yesterday. (In this case is 24 hours delay to pick up item again).
   - Red highlight indicates that at least one item in this set is unable to pick up in this cycle.
 ***
-<br>
 
 > **Collectibles drop down menu**:
 
-> ![Dropdown-menu](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki-en/Dropdown-menu.png)
+> ![Dropdown-menu](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki/en/Dropdown-menu.png)
 
 - At the top are amount of collected/ disabled items, value of each set, and reset button.
   - `Reset` button make all items from this set opaque on the map and in menu.
@@ -166,8 +190,9 @@ Some items may be marked on light green or red color. Green color indicates item
 > **Search**:
 
 - `Search` allows you to search collectibles by name. Separate items by `;`. (Example: flint arrowhead;obsidian arrowhead;ivory hairpin etc.)
-  - X on the right side allows you to clear search bar.
-  - 2 papers icon allows you to copy url address with your search query sting.
+  - ![X clear](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/action_indicator_clear.png) on the right side allows you to clear search bar.
+  - ![X clear](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/action_indicator_copy.png) allows you to copy url address with your search query sting.
+
 
 > **Settings**:
 
@@ -222,6 +247,12 @@ Some items may be marked on light green or red color. Green color indicates item
 - `Highlight low amount items` highlight the lowest amount of items in each set, depends on average amount of the rest items in this set.
   - `Highlight style` allows you to set highlight style on 'animated blinking' or 'static' stroke around the marker.
 
+
+> ![Inventory-menu](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki/en/manage-inventory.png)
+> ![Inventory-menu](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki/en/Inventory-popup.png)
+
+You can easily manage your inventory from menu using `+` and `-` buttons, and also if you have turned on `Enable inventory in popups` from marker popup using `↑` and `↓`.
+
 > **Route generator**:
 
 - `Use path finder` allows you to switch between two different route generators - basic route generator and pathfinder (advanced)
@@ -269,8 +300,8 @@ To import settings first chose .json file from your PC and then click `Import` b
 - Map can show you that collection is in te same cycle as yesterday (yellow exclamation mark on the right side of the set name) - In this case is 24 hours delay before you can pick up this item again.
 - Map shows you sets that you can't complete today due to game bug. Indicates it by highlighting item category and particular bugged item on red in menu. Also bugged items has big red cross on the marker.
 
-> ![Dropdown-menu](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki-en/Bugged-coins.png)
+> ![Dropdown-menu](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki/en/Bugged-coins.png)
 
 - Map shows you when night flowers are active. Indicates it by white glow around the marker.
 
-> ![Dropdown-menu](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki-en/night-flowers.png)
+> ![Dropdown-menu](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki/en/night-flowers.png)
