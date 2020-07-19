@@ -1,6 +1,6 @@
 ### _Welcome to the unofficial Red Dead Online Collector's Map and official User Guide!_
 
-_Written by Rakmarok, updated by Senexis (2020.01.06) and Michal__d (2020.07.18)_
+_Written by Rakmarok, updated by Senexis (2020.01.06) and Michal__d (2020.07.19)_
 
 This guide will help you understand _when_ you can find _what_ and _where_, as well as basic understanding of all functions the map is able to perform.
 
@@ -196,7 +196,7 @@ Some items may be marked on light green or red color. Green color indicates item
 
 > **Settings**:
 
-- `Language` allows you to change map language. (Help us by translating on Crowdin: https://crowdin.com/project/rdr2collectorsmap)
+- `Language` allows you to change map language. (Help us by translating on [Crowdin](https://crowdin.com/project/rdr2collectorsmap))
 - `Tool type` allows you to only show map markers that require a specific tool or tool set to collect the item.
 - `Reset markers daily` will automatically show all markers you hid before the daily reset. It also includes an option to show them manually, using `Reset`. All markers reset at 00:00 UTC.
 - `Reset markers now` allows you to reset all markers manually.
@@ -284,7 +284,7 @@ To import settings first chose .json file from your PC and then click `Import` b
 
 - `RDO Map` opens the 2nd map with random events, animals, plants, and other useful things in Red Dead Online.
 - `Read this map wiki` opens this wiki site.
-- `Report issues here!` will open a new tab to our GitHub project page where you can file a bug or issue report for us to look into! (You can also report bugs and contribute to the map on our Discord: https://discord.gg/eRPCBDy)
+- `Report issues here!` will open a new tab to our GitHub project page where you can file a bug or issue report for us to look into! (You can also report bugs and contribute to the map on our [Discord](https://discord.gg/eRPCBDy)).
 - `Donate` allows you to perform a one-time or monthly donation, if you want to thank Jean Röpke for his work on the map. It is highly appreciated!
 
 <br>
