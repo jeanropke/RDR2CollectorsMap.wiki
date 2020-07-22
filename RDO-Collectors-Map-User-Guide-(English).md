@@ -196,7 +196,7 @@ Some items may be marked on light green or red color. Green color indicates item
 
 > **Settings**:
 
-- `Language` allows you to change map language. (Help us by translating on [Crowdin](https://crowdin.com/project/rdr2collectorsmap))
+- `Language` allows you to change map language. (Help us by translating on [Crowdin](https://crowdin.com/project/rdr2collectorsmap)).
 - `Tool type` allows you to only show map markers that require a specific tool or tool set to collect the item.
 - `Reset markers daily` will automatically show all markers you hid before the daily reset. It also includes an option to show them manually, using `Reset`. All markers reset at 00:00 UTC.
 - `Reset markers now` allows you to reset all markers manually.
@@ -222,12 +222,12 @@ Some items may be marked on light green or red color. Green color indicates item
   - Other colors allows you to set all markers in one color (except weekly set items),
 - `Marker cluster` allows you to move a bit markers that are very close each other and hard to click.
 - `Markers shadows enabled` allows you to enable/ disable marker shadow. (It may increase map performance on slower PCs).
-- `Marker popups enabled` allows you to decide if clicking on the marker will hide it or open the popup. (Right clicking on the marker will always hide it)
+- `Marker popups enabled` allows you to decide if clicking on the marker will hide it or open the popup. (Right clicking on the marker will always hide it).
 - `Sort items alphabetically` allows you to sort items same as in game menu order or alphabetically.
 - `Double click to zoom in` allows you to zoom double clicking in any place on the map. Useful with touch screens.
 - `Clock in 24-hours format` allows you to change format of displayed game time.
 - `Show help on hover` open/ hide popup with help on the bottom of menu.
-- `Enable manual cycle input` allows you to set your custom cycle for each item category (it is not necessary, map is updated automatically)
+- `Enable manual cycle input` allows you to set your custom cycle for each item category (it is not necessary, map is updated automatically).
 - `Show coordinates on click` will show the coordinates of your current click point on the bottom of the map. Great for reporting items or correcting their positions!
 
 
@@ -235,9 +235,9 @@ Some items may be marked on light green or red color. Green color indicates item
 
 - `Enable inventory in popups` allows you to manage your inventory from marker popup.
 - `Toggling menu items updates inventory` clicking the item in menu will add/ remove item from the inventory.
-- `Collection reset updates inventory` allows you to set if collection reset button affects the amount of items in your inventory. (not recommended - use button `Sell`)
+- `Collection reset updates inventory` allows you to set if collection reset button affects the amount of items in your inventory. (not recommended - use button `Sell`).
 - `Automatically enable sold items` after use `Sell` button it automatically shows again on the map all items with amount of 0 in your inventory.
-- `Item stack size` allows you to set your custom items stack size. (max inventory size)
+- `Item stack size` allows you to set your custom items stack size. (max inventory size).
 - `Flowers soft stack size` allows you to set your custom stack size only for flowers independent from `Item stack size`.
 - `Reset inventory daily` resets your inventory at 00:00 UTC when cycles change.
 - `Enable advanced inventory options` allows you to enable more options (in every submenu) to easier manage your inventory.
@@ -257,15 +257,15 @@ You can easily manage your inventory from menu using `+` and `-` buttons, and al
 
 > **Route generator**:
 
-- `Use path finder` allows you to switch between two different route generators - basic route generator and pathfinder (advanced)
+- `Use path finder` allows you to switch between two different route generators - basic route generator and pathfinder (advanced).
 
   **Basic & Pathfinder**
-  - `Generate route on page visit` generates the route immediately when map will be loaded.
+  - `Generate route on page visit` generates the route immediately when after map load.
   - `Ignore collected items` allows you to generate route only between enabled items.
   - `Only items marked as important` allows you to generate route only between items marked as important (right-click on item in menu, or `Mark as important` in marker popup).
   - `Automatically update route` updates the route when anything change.
   - `Maximum line length` (def. 25) allows you to chose max route length between the items. If you set it too low route will not include all items, when you set it to high route will be not optimal.
-  - `Route starts at` and you to set indicative beginning of the route.
+  - `Route starts at` allows you to set indicative beginning of the route.
   - `... preference` allows you to set your preference of using fast travels and railroads.
 
 
@@ -278,7 +278,7 @@ To import settings first chose .json file from your PC and then click `Import` b
 
 > **Custom Routes**:
 
-- `Enable custom route` enables you to place a custom route line between collectible markers. Click the start of your route first, and then any marker you want to route to. This will create a line between those two points. To delete the line, click the last clicked marker again. You can also use `Clear custom route` to delete all placed lines at once. (Route is saved between the sessions and deleted automatically on day change)
+- `Enable custom route` enables you to place a custom route line between collectible markers. Click the start of your route first, and then any marker you want to route to. This will create a line between those two points. To delete the line, click the last clicked marker again. You can also use `Clear custom route` to delete all placed lines at once. (Route is saved between the sessions and deleted automatically on day change).
 - `Import route` enables you to import a shared route using the correct format.
 - `Export route` enables you to export your currently created custom route.
 
