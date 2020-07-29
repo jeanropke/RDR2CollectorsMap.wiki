@@ -1,5 +1,5 @@
 # Naturalist Update Changes
-On July 28th, Rockstar released a new update that made some changes to the Collector role as a whole that may change the effectiveness of using our map, or any map, going forward. This quick document will take you through the changes made to the map and what this means for you in your future Collector career.
+On July 28th 2020, Rockstar released a new update that made some changes to the Collector role as a whole that may change the effectiveness of using our map, or any map, going forward. This quick document will take you through the changes made to the map and what this means for you in your future Collector career.
 
 ## Fossils
 In the update, Rockstar added a new collectibles set; the Fossils. Currently, these collectibles are PlayStation 4 exclusive content and will be coming to other platforms at some point. All these collectibles will be added to the map soon, though they are randomized (see below for what this means).
