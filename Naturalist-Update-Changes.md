@@ -20,6 +20,9 @@ _Note: This, however, may have been fixed in the update, this is not yet known f
 ### So, the map is useless now?
 No. The map still will display all possible spawns for Collectibles, though it won't be able to provide you with the item you're obtaining from that spot anymore for items that had this randomization change.
 
+### What about the in-game maps? Are those useful now?
+No. Since the items have only been randomized but not moved, the in-game purchasable maps will still only get you to the locations of the dig site, they won't guarantee you an item, nor do they advertise this fact in the game either. In short, the usefulness of the in-game maps is still questionable.
+
 ### Weren't there already random dig spots? How's this different?
 Random dig spots were always random, unlike this change where they made previously set locations for set collectibles random. You will still be able to retrieve the same collectibles you were able to retrieve from random dig spots. This hasn't changed in this update.
 
