@@ -13,7 +13,9 @@ This change has been made for **Arrowheads, Coins, most Jewelry, some Heirlooms 
 This all means that you will not be able to easily complete the above sets every day anymore. Instead, what collectible you get will be luck-based. However, if you go to a spot where a coin was in the past, you will still get a coin, just not the specific coin you're looking for.
 
 ### So what about getting full sets? I'm going for 10 sets of every kind.
-While you may not be able to get a full set each day, you should be able to get all collectibles over time. However, if you have 9 items of a particular set, it may not automatically mean that you are guaranteed to get the 10th item if that's the one you're missing. Before the update, random digging spots were not guaranteed to give you an item if you already had 10 of the item it tried to give you, ending up with a dig spot that gave you nothing. _This, however, may have been fixed in the update, this is not yet known for certain._
+While you may not be able to get a full set each day, you should be able to get all collectibles over time. However, if you have 9 items of a particular set, it may not automatically mean that you are guaranteed to get the 10th item if that's the one you're missing. Before the update, random digging spots were not guaranteed to give you an item if you already had 10 of the item it tried to give you, ending up with a dig spot that gave you nothing.
+
+_Note: This, however, may have been fixed in the update, this is not yet known for certain._
 
 ### So, the map is useless now?
 No. The map still will display all possible spawns for Collectibles, though it won't be able to provide you with the item you're obtaining from that spot anymore.
