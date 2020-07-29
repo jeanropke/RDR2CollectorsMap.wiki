@@ -27,7 +27,7 @@ No. Since the items have only been randomized but not moved, the in-game purchas
 Random dig spots were always random, unlike this change where they made previously set locations for set collectibles random. You will still be able to retrieve the same collectibles you were able to retrieve from random dig spots. This hasn't changed in this update.
 
 ### What about the other sets?
-All other sets, **Cards, Bottles, and Flowers haven't changed in the update**. This means the map will still be able to provide you with locations for those items.
+All other sets, **Cards, Bottles, Eggs, and Flowers haven't changed in the update**. This means the map will still be able to provide you with locations for those items.
 
 ## Cycles
 As is to be expected, Rockstar changed the way cycles work again, and does not overlap with our previous method of determining the daily cycles for items. However, this in itself isn't a big deal as we have ways to quickly check which cycles are active today manually, so other than a little bit of added waiting, nothing has changed in this regard. **Again, it just takes a little more time to figure out the cycles, that's all.**
