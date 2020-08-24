@@ -1,3 +1,5 @@
+_Written by Senexis (2020.07.29) updated by Michal__d (2020.08.24)_
+
 # Naturalist Update Changes
 On July 28th 2020, Rockstar released a new update that made some changes to the Collector role as a whole that may change the effectiveness of using our map, or any map, going forward. This quick document will take you through the changes made to the map and what this means for you in your future Collector career.
 
@@ -27,5 +29,87 @@ Random dig spots were always random, unlike this change where they made previous
 ### What about the other sets?
 All other sets, **Cards, Bottles, Eggs, and Flowers haven't changed in the update**. This means the map will still be able to provide you with locations for those items.
 
-## Cycles
-As is to be expected, Rockstar changed the way cycles work again, and does not overlap with our previous method of determining the daily cycles for items. However, this in itself isn't a big deal as we have ways to quickly check which cycles are active today manually, so other than a little bit of added waiting, nothing has changed in this regard. **Again, it just takes a little more time to figure out the cycles, that's all.**
+## When i can find item I need from jewelry and heirlooms?
+Some items from categories like jewelry or heirlooms are not random. You can find exact item you need in some specific cycles. This tables shows in which cycle you can find what you need:
+
+
+| Bracelets | Available in cycles: |
+|:---|---:|
+| Abello Ruby Bangle Bracelet | 1, 3, 5 |
+| Durant Pearl Bracelet | 1, 2, 3, 6 |
+| Elliston Carved Bracelet | 5 |
+| Greco Sapphire Bracelet | 1, 5 |
+| Hajnal Garnet Bangle Bracelet | 1, 3 |
+| Helena Sapphire Bracelet | 1, 2, 3 |
+| Infanta Turquoise Bracelet | 1 |
+| Ojeda Rose Gold Bangle Bracelet | 1, 2, 6 |
+
+<br>
+
+| Earrings | Available in cycles: |
+|:---|---:|
+| Beauchene Ruby Earrings | - |
+| Calumet Turquoise Earrings | 3, 4 |
+| Duchess Emerald Earrings | 2 |
+| Emmeline Coral Earrings | - |
+| Endicott Diamond Earrings | - |
+| Harford Garnet Earrings | 3 |
+| Josephine Pearl Earrings | 1, 5 |
+| Orchidee Diamond Earrings | 2 |
+| Royal Victoria Diamond Earrings | - |
+| Sterling Tooth Earrings | - |
+| Ursula Citrine Earrings | - |
+
+<br>
+
+| Necklaces | Available in cycles: |
+|:---|---:|
+| Ainsworth Cross Necklace | 1, 3, 4 |
+| Blakely Miniature Necklace | 1, 2, 6 |
+| Braxton Amethyst Necklace | 1, 2, 3 |
+| Dane Topaz Necklace | 1, 5 |
+| Gosselin White Gold Necklace | 2, 3, 4 |
+| Pelle Pearl Necklace | 3, 4 |
+| Richelieu Amethyst Necklace | 1, 2, 3, 6 |
+| Rou Pearl Necklace | 1, 5 |
+| Tuamotu Pearl Necklace | 3 |
+
+<br>
+
+| Rings | Available in cycles: |
+|:---|---:|
+| Aubrey Onyx Ring | 2, 6 |
+| Banais Topaz Ring | 2, 3, 4, 6 |
+| Beaulieux Diamond Ring | 2, 3, 4 |
+| Bonnard Pearl Ring | 1, 3, 5 |
+| Bosque Emerald Ring | - |
+| Harland Coral Ring | 2 |
+| Magnate Turquoise Ring | 1, 3, 5 |
+| Pilgrim Moonstone Ring | 2, 6 |
+| Sackville Diamond Ring | 2, 3, 4 |
+| Thorburn Turquoise Ring | 3, 4 |
+| Yates Diamond Ring | 2, 6 |
+
+<br>
+
+| Heirlooms | Available in cycles: |
+|:---|---:|
+| Boar Bristle Brush | 1, 2, 3, 4, 5, 6 |
+| Boxwood Comb | 1, 2, 3, 4, 5, 6 |
+| Carved Wooden Hairpin | - |
+| Cherrywood Comb | 1, 2, 3, 4, 5, 6 |
+| Ebony Hairbrush | 1, 2, 3, 4, 5, 6 |
+| Ebony Hairpin | 3, 5 |
+| Goat Hair Brush | 1, 2, 3, 4, 5, 6 |
+| Horse Hair Brush | 1, 2, 3, 4, 5, 6 |
+| Ivory Comb | 1, 2, 3, 4, 5, 6 |
+| Ivory Hairpin | 1, 2, 4, 6 |
+| Jade Hairpin | 1, 4 |
+| Metal Hairpin | - |
+| New Guinea Rosewood Hairbrush | 1, 2, 3, 4, 5, 6 |
+| Rosewood Hairbrush | 1, 2, 3, 4, 5, 6 |
+| Tortoiseshell Comb | 1, 2, 3, 4, 5, 6 |
+
+
+Playing daily you still should be able to easily complete Bracelets and Necklaces sets.
+In case of Family heirlooms it also shouldn't be that hard because game drop that random items very often from random heirloom spots (20% probability).
