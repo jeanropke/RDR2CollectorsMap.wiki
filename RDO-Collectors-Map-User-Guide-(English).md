@@ -176,7 +176,9 @@ Inside the relevant item category:
 - This has the same effect as using `Remove/add from map` directly on the map; lowering their opacity and excluding them from the dynamic route. Click/tap again to reactivate them.
 - Right-clicking on the item (long press on mobile) will mark it as important.
 
-Some items may be marked on light green or red color. Green color indicates item belonging to the Madam Nazar weekly collection. Red color indicates bugged item, impossible to pick up.
+Some items may be marked on light green or red color.
+Green color indicates item belonging to the Madam Nazar weekly collection. Red color indicates randomized item or bugged - impossible to pick up.
+Randomized items (unavailable in current cycle) has red exclamation mark on item image in menu, and are permanently disabled.
 
 
 > **Utilities**:
@@ -198,6 +200,12 @@ Some items may be marked on light green or red color. Green color indicates item
 
 - `Language` allows you to change map language. (Help us by translating on [Crowdin](https://crowdin.com/project/rdr2collectorsmap)).
 - `Tool type` allows you to only show map markers that require a specific tool or tool set to collect the item.
+- `Filter markers` allows you to filter markers based on certain criteria:
+  - `None` filter is disabled and shows all markers on the map.
+  - `Moonshiner` shows only items used in moonshine production.
+  - `Naturalist` shows only items used to produce naturalist items.
+  - `Weekly set` shows only items belongs to Madam Nazar weekly collection set.
+  - `Important items` shows only items marked earlier as important.
 - `Reset markers daily` will automatically show all markers you hid before the daily reset. It also includes an option to show them manually, using `Reset`. All markers reset at 00:00 UTC.
 - `Reset markers now` allows you to reset all markers manually.
 - `Clear important markers` allows you to remove highlight from all important markers.
