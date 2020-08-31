@@ -3,3 +3,5 @@
 |[![](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/br.png)](https://github.com/jeanropke/RDR2CollectorsMap/wiki/Home-pt-BR)|[![](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/ru.png)](https://github.com/jeanropke/RDR2CollectorsMap/wiki/Home-ru-RU)||
 
 
+***
+
