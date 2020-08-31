@@ -206,6 +206,7 @@ Randomized items (unavailable in current cycle) has red exclamation mark on item
   - `Naturalist` shows only items used to produce naturalist items.
   - `Weekly set` shows only items belongs to Madam Nazar weekly collection set.
   - `Important items` shows only items marked earlier as important.
+  - `Only static` shows only static items. No random spot on the map.
 - `Reset markers daily` will automatically show all markers you hid before the daily reset. It also includes an option to show them manually, using `Reset`. All markers reset at 00:00 UTC.
 - `Reset markers now` allows you to reset all markers manually.
 - `Clear important markers` allows you to remove highlight from all important markers.
