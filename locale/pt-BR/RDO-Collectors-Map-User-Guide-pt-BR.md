@@ -223,3 +223,25 @@ Itens aleatórios (indisponível no ciclo atual) tem um ponto de interrogação 
 - `Mostrar ...` todas essas opções mostram mais configurações no menu.
 - `Recarregar o mapa agora` permite que você recarregue o mapa (carrega todos as configurações e marcadores novamente).
 - `Redefinir todas configurações` permite que você apague todos os dados salvos em cookies & localStorage. (isso remove todo seu progresso, configurações salvas no menu, estado dos marcadores) Aviso - essa ação não pode ser desfeita!
+
+> **Personalização**:
+
+- `Opacidade do overlay` permite que você altere a opacidade padrão de interiores de construções, cavernas...
+- `Tamanho do marcador` permite que você escolha o tamanho padrão dos marcadores (útil para DPI alto ou telas pequenas).
+- `Opacidade do marcador` permite que você escolha a opacidade padrão dos marcadores (itens desativados vão ter 1/3 da opacidade padrão).
+- `Cores dos marcadores` permite que você escolha diferentes variações de cores para os marcadores:
+  - `Por ciclo` - cores dos marcadores baseado nos ciclos,
+  - `Por categoria` - cores dos marcadores baseado nas categorias,
+  - `Auto - laranja/azul escuro` - cores dos marcadores baseado no modo do mapa (claro/escuro),
+  - Outras cores permitem que você escolha uma cor para todos os itens (exceto itens da coleção semanal),
+- `Juntar marcadores` permite que você mova os marcadores que estão próximos um do outro, ficando mais fácil de clicar.
+- `Ativar sombra dos marcadores` permite que você ative/desative sombra nos marcadores. (Pode melhorar o desempenho em computadores mais fracos).
+- `Ativar popups dos marcadores` permite que você escolha se quer que o popup abra ou desative o item ao clicar. (Clique com o botão direito sempre vai desativar).
+- `Ordenar itens alfabeticamente` permite que você ordene os itens na mesma ordem do jogo ou alfabeticamente.
+- `Clique duplo para dar zoom` permite que você dê zoom no mapa ao dar dois cliques. Útil em touch screens.
+- `Relógio no formato 24 horas` permite que você altere o formato da hora do jogo.
+- `Mostrar ajuda ao passar por cima` abre/esconde um popup com ajuda na parte de baixo do menu.
+- `Ativar entrada manual de ciclos` permite que você coloque um ciclo manualmente em cada categoria (não é necessário mudar, o mapa define automaticamente).
+- `Mostrar coordenadas ao clicar` mostra as coordenadas do local onde você clicou em uma caixa na parte inferior do mapa. Ótimo para reportar itens ou corrigir sua posição!
+
+
