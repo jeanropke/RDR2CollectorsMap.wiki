@@ -4,10 +4,10 @@
 
 ***
 
-## Basics
+## Básico
 
-* **[Home](https://github.com/jeanropke/RDR2CollectorsMap/wiki/Home)**
-* **[Guide](https://github.com/jeanropke/RDR2CollectorsMap/wiki/RDO-Collectors-Map-User-Guide)**
+* **[Início](https://github.com/jeanropke/RDR2CollectorsMap/wiki/Home-pt-BR)**
+* **[Guia](https://github.com/jeanropke/RDR2CollectorsMap/wiki/RDO-Collectors-Map-User-Guide-pt-BR)**
 
 ## Misc
 * **[Naturalist Update Changes](https://github.com/jeanropke/RDR2CollectorsMap/wiki/Naturalist-Update-Changes)**
