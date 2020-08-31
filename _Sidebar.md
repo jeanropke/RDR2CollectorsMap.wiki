@@ -8,6 +8,10 @@
 
 * **[Home](https://github.com/jeanropke/RDR2CollectorsMap/wiki/Home)**
 * **[Guide](https://github.com/jeanropke/RDR2CollectorsMap/wiki/RDO-Collectors-Map-User-Guide)**
+  * **[Map Marker Colours](https://github.com/jeanropke/RDR2CollectorsMap/wiki/RDO-Collectors-Map-User-Guide#map-marker-colours)**
+  * **[The collection cycles & Collection cycle change time](https://github.com/jeanropke/RDR2CollectorsMap/wiki/RDO-Collectors-Map-User-Guide#the-collection-cycles--collection-cycle-change-time)**
+  * **[Basic Map Functionality](https://github.com/jeanropke/RDR2CollectorsMap/wiki/RDO-Collectors-Map-User-Guide#basic-map-functionality)**
+  * **[Side Bar Menu](https://github.com/jeanropke/RDR2CollectorsMap/wiki/RDO-Collectors-Map-User-Guide#side-bar-menu)**
 
 ## Misc
 * **[Naturalist Update Changes](https://github.com/jeanropke/RDR2CollectorsMap/wiki/Naturalist-Update-Changes)**
