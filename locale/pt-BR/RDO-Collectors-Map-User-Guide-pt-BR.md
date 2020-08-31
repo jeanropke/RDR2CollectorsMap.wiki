@@ -283,25 +283,26 @@ Você pode facilmente gerenciar seu inventário a partir do menu usando os botõ
   - `Config de ...` permite que você escolha a preferencia de usar Viagem rápida ou ferrovias.
 
 
-> **Import/ Export**:
+> **Importar/Exportar**:
 
-- `Settings` allows you to export all your data to the .json file and for example import it on another PC. (this contains all map, menu and inventory settings).
-To export settings click `Export` button and save file on your PC.
-To import settings first chose .json file from your PC and then click `Import` button. This will reload the map and apply all settings.
-- `User Pins` allows you to import/ export your custom pins. (same method as with settings ↑ ).
+- `Configurações` permite que você exporte todas suas configurações em um arquivo .json e, por exemplo, importar em outro PC. (isso contêm todas 
+ as configurações do mapa, menu e inventário).
+Para exportar, clique no botão `Exportar` e salve o arquivo no seu PC.
+Para importar, primeiro escolha o arquivo .json do seu PC e depois clique no botão `Importar`. Ao fazer isso, o mapa vai recarregar e aplicar todas as configurações.
+- `Pins do Usuário` permite que você importe/exporte seus pins em um arquivo .json. (o mesmo método das configurações ↑ ).
 
-> **Custom Routes**:
+> **Rotas personalizadas**:
 
-- `Enable custom route` enables you to place a custom route line between collectible markers. Click the start of your route first, and then any marker you want to route to. This will create a line between those two points. To delete the line, click the last clicked marker again. You can also use `Clear custom route` to delete all placed lines at once. (Route is saved between the sessions and deleted automatically on day change).
-- `Import route` enables you to import a shared route using the correct format.
-- `Export route` enables you to export your currently created custom route.
+- `Ativar rota pers.` permite você colocar uma linha entre dois marcadores de itens. Clique em algum marcador para começar sua rota, e em seguida, clique em outro. Isso vai criar uma linha entre esses dois pontos. Para remover uma linha, clique no marcador que queira remover. Você pode usar a opção `Limpar` para deletar todas as linhas de uma vez. (A rota é salva entre as sessões e excluída automaticamente na mudança do dia).
+- `Importar rota` permite você importar uma rota compartilhada usando o formato correto.
+- `Exportar rota` permite exportar a rota atual com o formato correto para que outros possam usar em seus mapas.
 
-> **Links/ Information**:
+> **Links/Informação**:
 
-- `RDO Map` opens the 2nd map with random events, animals, plants, and other useful things in Red Dead Online.
-- `Read this map wiki` opens this wiki site.
-- `Report issues here!` will open a new tab to our GitHub project page where you can file a bug or issue report for us to look into! (You can also report bugs and contribute to the map on our [Discord](https://discord.gg/eRPCBDy)).
-- `Donate` allows you to perform a one-time or monthly donation, if you want to thank Jean Röpke for his work on the map. It is highly appreciated!
+- `Mapa do RDO` abre outro mapa com eventos aleatórios, animais, plantas e outras coisas úteis no Red Dead Online.
+- `Leia a Wiki do mapa` abre essa página da wiki.
+- - `Reporte problemas/sugestões aqui` vai abrir uma nova aba do projeto no GitHub onde você pode preencher um formulário para bugs ou problemas para que possamos analisar! (Você também pode reportar e contribuir em nosso [Discord](https://discord.gg/eRPCBDy)).
+- `Donate` permite que você faça uma doação única ou mensal, se você quer agradecer o Jean Ropke pelo trabalho no mapa. É muito apreciado!
 
 <br>
 
@@ -309,15 +310,14 @@ To import settings first chose .json file from your PC and then click `Import` b
 
 <br>
 
-> **Other useful map features**:
-- Right-clicking on the marker will automatically disable marker from the map.
-- Right-clicking on the item in menu will mark this item as important.
-- Clicking the timer in left top corner switch between timer/ clock in game/ amount of collected items/ % of collected items.
-- Map can show you that collection is in te same cycle as yesterday (yellow exclamation mark on the right side of the set name) - In this case is 24 hours delay before you can pick up this item again.
-- Map shows you sets that you can't complete today due to game bug. Indicates it by highlighting item category and particular bugged item on red in menu. Also bugged items has big red cross on the marker.
+> **Outros recursos úteis do mapa**:
+- Clicar com o botão direito em um marcador vai desativer ele do mapa.
+- Clicar com o botão direito em um item no menu vai marcar como importante.
+- Ao clicar no cronômetro no canto superior esquerdo vai mudar entre o cronômetro/relógio do jogo/quantidade de itens coletados/% de itens coletados.
+- O mapa mostra quais coleções você não pode completar devido a algum bug do jogo, destacando a categoria e o item com bug em vermelho no menu. Os itens bugados também tem um X vermelho no marcador.
 
 > ![Dropdown-menu](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki/en/Bugged-coins.png)
 
-- Map shows you when night flowers are active. Indicates it by white glow around the marker.
+- O mapa mostra quando flores noturnas estão ativas, destacando-as com um brilho ao redor do marcador.
 
 > ![Dropdown-menu](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki/en/night-flowers.png)
