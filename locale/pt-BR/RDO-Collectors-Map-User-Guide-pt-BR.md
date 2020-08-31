@@ -158,3 +158,68 @@ Dentro da categoria que o item pertence:
 
 ***
 <br>
+
+> ![Menu-big](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki/pt-br/Menu-big.png)
+
+- `Esconder tudo` esconde todos os marcadores. 
+- `Mostrar tudo` mostra todos os marcadores. 
+- Clicar no nome da coleção vai esconder/mostrar no mapa.
+- Clicar na seta próxima ao nome da coleção vai abrir/fechar o menu suspenso.
+- Passar por cima de qualquer configuração (manter pressionado no celular) para ver uma ajuda no menu.
+- Alertas no menu:
+  - Um ponto de exclamação amarelo indica que a coleção está no mesmo ciclo de ontem. (Neste caso, tem 24 horas de atraso para pegar o item novamente).
+  - Destaque em vermelho indica que pelo menos um item desta coleção não é possível obter.
+***
+
+> **Menu suspenso de Colecionáveis**:
+
+> ![Dropdown-menu](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki/pt-br/Dropdown-menu.png)
+
+- No topo fica a quantidade de itens coletados/desativados, valor de cada coleção, e o botão de redefinir.
+  - `Redefinir` torna todos os itens desta coleção opacos no mapa e no menu.
+- Clicar no item faz que ele seja adicionado/removido do mapa e um risco é feito sobre ele.
+- Tem o mesmo efeito se usar `Remover/Adicionar ao mapa` no mapa; reduzindo a opacidade e removendo da rota dinâmica. Clique novamente para reativar.
+- Clicar com o botão direito no item (manter pressionado no celular) irá marcá-lo como importante.
+
+Alguns itens podem ser marcados em verde claro ou vermelho.
+A cor verde indica que o item pertence à coleção semanal da Madame Nazar. A cor vermelha indica item aleatório ou bugado - impossível de pegar.
+Itens aleatórios (indisponível no ciclo atual) tem um ponto de interrogação vermelho na imagem do item no menu, e estão permanentemente desativados.
+
+
+> **Utilidades**:
+
+- `Madame Nazar` vai esconder/mostrar a localização dela.
+- `Viagem Rápida` vai esconder/mostrar todos os locais de viagem rápida.
+- `Pins do usuário` vai esconder/mostrar todos os seus marcadores customizados.
+- `Encontros Aleatórios` abre o mapa do RDO.
+- `Tesouros` vai esconder/mostrar a área de busca de mapas do tesouro (que só é visto no jogo após abrir o mapa correspondente, permitindo que planeje suas rotas para incluir os mapas ao coletar itens).
+
+> **Pesquisar**:
+
+- `Pesquisar` permite pesquisar colecionáveis pelo nome. Separe os nomes com `;`. (Exemplo: ponta de flecha partida;flecha de obsidiana;"nickel" de 1792 etc.)
+  - ![X clear](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/action_indicator_clear.png) permite que você limpe a barra de pesquisa.
+  - ![X clear](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/action_indicator_copy.png) permite que você copie a url com sua linha de consulta de pesquisa.
+
+
+> **Configurações**:
+
+- `Idioma` permite que você mude o idioma. (Ajude-nos a traduzir em [Crowdin](https://crowdin.com/project/rdr2collectorsmap)).
+- `Ferramenta` permite que seja mostrado apenas os marcadores que necessitam a ferramenta específica para ser coletado.
+- `Filtrar marcadores` permite que você filtre marcadores baseado em certos critérios:
+  - `Nenhum` desativa o filtro e mostra todos os marcadores no mapa.
+  - `Moonshiner` mostra apenas os itens usados para fabricar moonshine.
+  - `Naturalista` mostra apenas os itens usados para criar os itens do naturalista.
+  - `Coleção semanal` mostra apenas os itens que estão na coleção semanal da Madame Nazar.
+  - `Itens importantes` mostra apenas os itens que estão marcados como importante.
+  - `Apenas estáticos` mostra apenas os itens estáticos. Sem locais aleatórios no mapa.
+- `Redefinir diariamente` vai mostrar automaticamente todos os marcadores que você escondeu antes do ciclo mudar. Também tem a opção de redefinir manualmente usando `Redefinir`. Todos os marcadores são redefinidos às 00:00 UTC.
+- `Redefinir marcadores agora` permite que você redefina todos os marcadores manualmente.
+- `Limpar marcadores importantes` permite que você remova todos os marcadores importantes.
+- `Mostrar eventos do modo livre` permite que você habilite avisos com futuros eventos (Profissão e Geral).
+- `Criar novo pin ao clicar` permite que você crie um novo pin na posição clicada.
+- `Ativar edição de pins` permite que você edite seus pins (descrição, nome, ícone, posição).
+- `Criar um novo pin` permite que você crie um novo pin no centro do mapa.
+- `Ativar inventário` permite que você ative o inventário para mostrar o progresso de coletar múltiplos itens/coleções.
+- `Mostrar ...` todas essas opções mostram mais configurações no menu.
+- `Recarregar o mapa agora` permite que você recarregue o mapa (carrega todos as configurações e marcadores novamente).
+- `Redefinir todas configurações` permite que você apague todos os dados salvos em cookies & localStorage. (isso remove todo seu progresso, configurações salvas no menu, estado dos marcadores) Aviso - essa ação não pode ser desfeita!
