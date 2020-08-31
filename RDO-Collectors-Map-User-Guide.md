@@ -128,7 +128,7 @@ percent of collected items:
 
 ## Side Bar Menu:
 
-**Collectibles**:
+> **Collectibles**:
 
 - Date of the last map update (note that it is UTC time).
 - Amount of collected items (for current day).
