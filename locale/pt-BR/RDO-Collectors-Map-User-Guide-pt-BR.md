@@ -311,7 +311,7 @@ Para importar, primeiro escolha o arquivo .json do seu PC e depois clique no bot
 <br>
 
 > **Outros recursos úteis do mapa**:
-- Clicar com o botão direito em um marcador vai desativer ele do mapa.
+- Clicar com o botão direito em um marcador vai desativar ele do mapa.
 - Clicar com o botão direito em um item no menu vai marcar como importante.
 - Ao clicar no cronômetro no canto superior esquerdo vai mudar entre o cronômetro/relógio do jogo/quantidade de itens coletados/% de itens coletados.
 - O mapa mostra quais coleções você não pode completar devido a algum bug do jogo, destacando a categoria e o item com bug em vermelho no menu. Os itens bugados também tem um X vermelho no marcador.
