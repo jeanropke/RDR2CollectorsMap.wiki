@@ -114,7 +114,7 @@ percent of collected items:
 
 
 - This is the pop-up menu that appears after clicking/tapping a map marker.
-- On the top is the collectible name and next to it the current cycle umber.
+- On the top is the collectible name and next to it the current cycle number.
 - Under the item name is a short description of the precise location, if applicable.
 - `Copy marker link` allows you to copy marker url. If you paste this url to the browser, map automatically show your corresponding marker.
 - `Video` link to the video where you can see exact item location.
