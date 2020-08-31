@@ -8,10 +8,10 @@
 
 * **[Início](https://github.com/jeanropke/RDR2CollectorsMap/wiki/Home-pt-BR)**
 * **[Guia](https://github.com/jeanropke/RDR2CollectorsMap/wiki/RDO-Collectors-Map-User-Guide-pt-BR)**
-  * **[Cores dos Marcadores](https://github.com/jeanropke/RDR2CollectorsMap/wiki/RDO-Collectors-Map-User-Guide#cores-dos-marcadores)**
-  * **[Os Ciclos das Coleções & Mudança de Ciclos das Coleções](https://github.com/jeanropke/RDR2CollectorsMap/wiki/RDO-Collectors-Map-User-Guide#os-ciclos-das-coleções--mudança-de-ciclos-das-coleções)**
-  * **[Funções Básicas do Mapa](https://github.com/jeanropke/RDR2CollectorsMap/wiki/RDO-Collectors-Map-User-Guide#funções-básicas-do-mapa)**
-  * **[Menu da Barra Lateral](https://github.com/jeanropke/RDR2CollectorsMap/wiki/RDO-Collectors-Map-User-Guide#menu-da-barra-lateral)**
+  * **[Cores dos Marcadores](https://github.com/jeanropke/RDR2CollectorsMap/wiki/RDO-Collectors-Map-User-Guide-pt-BR#cores-dos-marcadores)**
+  * **[Os Ciclos das Coleções & Mudança de Ciclos das Coleções](https://github.com/jeanropke/RDR2CollectorsMap/wiki/RDO-Collectors-Map-User-Guide-pt-BR#os-ciclos-das-coleções--mudança-de-ciclos-das-coleções)**
+  * **[Funções Básicas do Mapa](https://github.com/jeanropke/RDR2CollectorsMap/wiki/RDO-Collectors-Map-User-Guide-pt-BR#funções-básicas-do-mapa)**
+  * **[Menu da Barra Lateral](https://github.com/jeanropke/RDR2CollectorsMap/wiki/RDO-Collectors-Map-User-Guide-pt-BR#menu-da-barra-lateral)**
 
 ## Misc
 * **[Naturalist Update Changes](https://github.com/jeanropke/RDR2CollectorsMap/wiki/Naturalist-Update-Changes)**
