@@ -262,25 +262,25 @@ Itens aleatórios (indisponível no ciclo atual) tem um ponto de interrogação 
   - `Estilo do destaque` permite que você defina um estilo de destaque, 'Animado' ou 'Estático ' ao redor do marcador.
 
 
-> ![Inventory-menu](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki/en/manage-inventory.png)
-> ![Inventory-menu](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki/en/Inventory-popup.png)
+> ![Inventory-menu](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki/pt-br/manage-inventory.png)
+> ![Inventory-menu](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki/pt-br/Inventory-popup.png)
 
-You can easily manage your inventory from menu using `+` and `-` buttons, and also if you have turned on `Enable inventory in popups` from marker popup using `↑` and `↓`.
-  - `Sell` button decrease amount of each item from this set in your inventory by 1.
+Você pode facilmente gerenciar seu inventário a partir do menu usando os botões `+` e `-`. Você também pode usar os botões `↑` e `↓` no popup do marcador, caso tenha ativado a opção `Ativar inventário no popup`.
+  - `Vender` diminui a quantidade de cada item do seu inventário em 1.
 
 
-> **Route generator**:
+> **Gerador de rotas**:
 
-- `Use path finder` allows you to switch between two different route generators - basic route generator and pathfinder (advanced).
+- `Usar 'path finder' (lento)` permite que você escolha qual gerador de rotas queira usar - gerador de rotas básico e pathfinder (avançado).
 
-  **Basic & Pathfinder**
-  - `Generate route on page visit` generates the route immediately when after map load.
-  - `Ignore collected items` allows you to generate route only between enabled items.
-  - `Only items marked as important` allows you to generate route only between items marked as important (right-click on item in menu, or `Mark as important` in marker popup).
-  - `Automatically update route` updates the route when anything change.
-  - `Maximum line length` (def. 25) allows you to chose max route length between the items. If you set it too low route will not include all items, when you set it to high route will be not optimal.
-  - `Route starts at` allows you to set indicative beginning of the route.
-  - `... preference` allows you to set your preference of using fast travels and railroads.
+  **Básico & Pathfinder**
+  - `Gerar rota em cada visita` gera a rota imediatamente quando a página é carregada.
+  - `Ignorar itens coletados` permite que gere rotas apenas com itens ativos.
+  - `Apenas itens marcados como importante` permite que gere rotas apenas com itens marcados como importante (clique com o botão direito no item no menu ou `Marcar como importante` no popup do marcador).
+  - `Atualizar rotas automaticamente` atualiza a rota quando alguma coisa é modificada.
+  - `Tamanho máximo da linha` (padrão é 25) permite que você escolha o tamanho máximo da rota entre os itens. Se você colocar um valor muito baixo nem todos os itens vão ser incluídos, quando usar um valor muito alto não vai ser uma rota otimizada.
+  - `Rota começa em` permite que você escolha onde começa a rota.
+  - `Config de ...` permite que você escolha a preferencia de usar Viagem rápida ou ferrovias.
 
 
 > **Import/ Export**:
