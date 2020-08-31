@@ -245,3 +245,79 @@ Itens aleatórios (indisponível no ciclo atual) tem um ponto de interrogação 
 - `Mostrar coordenadas ao clicar` mostra as coordenadas do local onde você clicou em uma caixa na parte inferior do mapa. Ótimo para reportar itens ou corrigir sua posição!
 
 
+> **Inventário**: (Disponível após clicar em `Ativar inventário` em `Configurações`):
+
+- `Enable inventory in popups` allows you to manage your inventory from marker popup.
+- `Toggling menu items updates inventory` clicking the item in menu will add/ remove item from the inventory.
+- `Collection reset updates inventory` allows you to set if collection reset button affects the amount of items in your inventory. (not recommended - use button `Sell`).
+- `Automatically enable sold items` after use `Sell` button it automatically shows again on the map all items with amount of 0 in your inventory.
+- `Item stack size` allows you to set your custom items stack size. (max inventory size).
+- `Flowers soft stack size` allows you to set your custom stack size only for flowers independent from `Item stack size`.
+- `Reset inventory daily` resets your inventory at 00:00 UTC when cycles change.
+- `Enable advanced inventory options` allows you to enable more options (in every submenu) to easier manage your inventory.
+  - `Disable collected` (in category submenu) hide from map all items that you already have in your inventory.
+  - `Collect all` (in category submenu) allows you to increase amount of the whole set items by 1.
+- `Clear inventory` set amount of all items in your inventory to 0 (it dos not affect disabled items - to make all markers opaque on map again use `Reset markers now` option).
+- `Highlight low amount items` highlight the lowest amount of items in each set, depends on average amount of the rest items in this set.
+  - `Highlight style` allows you to set highlight style on 'animated blinking' or 'static' stroke around the marker.
+
+
+> ![Inventory-menu](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki/en/manage-inventory.png)
+> ![Inventory-menu](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki/en/Inventory-popup.png)
+
+You can easily manage your inventory from menu using `+` and `-` buttons, and also if you have turned on `Enable inventory in popups` from marker popup using `↑` and `↓`.
+  - `Sell` button decrease amount of each item from this set in your inventory by 1.
+
+
+> **Route generator**:
+
+- `Use path finder` allows you to switch between two different route generators - basic route generator and pathfinder (advanced).
+
+  **Basic & Pathfinder**
+  - `Generate route on page visit` generates the route immediately when after map load.
+  - `Ignore collected items` allows you to generate route only between enabled items.
+  - `Only items marked as important` allows you to generate route only between items marked as important (right-click on item in menu, or `Mark as important` in marker popup).
+  - `Automatically update route` updates the route when anything change.
+  - `Maximum line length` (def. 25) allows you to chose max route length between the items. If you set it too low route will not include all items, when you set it to high route will be not optimal.
+  - `Route starts at` allows you to set indicative beginning of the route.
+  - `... preference` allows you to set your preference of using fast travels and railroads.
+
+
+> **Import/ Export**:
+
+- `Settings` allows you to export all your data to the .json file and for example import it on another PC. (this contains all map, menu and inventory settings).
+To export settings click `Export` button and save file on your PC.
+To import settings first chose .json file from your PC and then click `Import` button. This will reload the map and apply all settings.
+- `User Pins` allows you to import/ export your custom pins. (same method as with settings ↑ ).
+
+> **Custom Routes**:
+
+- `Enable custom route` enables you to place a custom route line between collectible markers. Click the start of your route first, and then any marker you want to route to. This will create a line between those two points. To delete the line, click the last clicked marker again. You can also use `Clear custom route` to delete all placed lines at once. (Route is saved between the sessions and deleted automatically on day change).
+- `Import route` enables you to import a shared route using the correct format.
+- `Export route` enables you to export your currently created custom route.
+
+> **Links/ Information**:
+
+- `RDO Map` opens the 2nd map with random events, animals, plants, and other useful things in Red Dead Online.
+- `Read this map wiki` opens this wiki site.
+- `Report issues here!` will open a new tab to our GitHub project page where you can file a bug or issue report for us to look into! (You can also report bugs and contribute to the map on our [Discord](https://discord.gg/eRPCBDy)).
+- `Donate` allows you to perform a one-time or monthly donation, if you want to thank Jean Röpke for his work on the map. It is highly appreciated!
+
+<br>
+
+***
+
+<br>
+
+> **Other useful map features**:
+- Right-clicking on the marker will automatically disable marker from the map.
+- Right-clicking on the item in menu will mark this item as important.
+- Clicking the timer in left top corner switch between timer/ clock in game/ amount of collected items/ % of collected items.
+- Map can show you that collection is in te same cycle as yesterday (yellow exclamation mark on the right side of the set name) - In this case is 24 hours delay before you can pick up this item again.
+- Map shows you sets that you can't complete today due to game bug. Indicates it by highlighting item category and particular bugged item on red in menu. Also bugged items has big red cross on the marker.
+
+> ![Dropdown-menu](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki/en/Bugged-coins.png)
+
+- Map shows you when night flowers are active. Indicates it by white glow around the marker.
+
+> ![Dropdown-menu](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki/en/night-flowers.png)
