@@ -247,19 +247,19 @@ Itens aleatórios (indisponível no ciclo atual) tem um ponto de interrogação 
 
 > **Inventário**: (Disponível após clicar em `Ativar inventário` em `Configurações`):
 
-- `Enable inventory in popups` allows you to manage your inventory from marker popup.
-- `Toggling menu items updates inventory` clicking the item in menu will add/ remove item from the inventory.
-- `Collection reset updates inventory` allows you to set if collection reset button affects the amount of items in your inventory. (not recommended - use button `Sell`).
-- `Automatically enable sold items` after use `Sell` button it automatically shows again on the map all items with amount of 0 in your inventory.
-- `Item stack size` allows you to set your custom items stack size. (max inventory size).
-- `Flowers soft stack size` allows you to set your custom stack size only for flowers independent from `Item stack size`.
-- `Reset inventory daily` resets your inventory at 00:00 UTC when cycles change.
-- `Enable advanced inventory options` allows you to enable more options (in every submenu) to easier manage your inventory.
-  - `Disable collected` (in category submenu) hide from map all items that you already have in your inventory.
-  - `Collect all` (in category submenu) allows you to increase amount of the whole set items by 1.
-- `Clear inventory` set amount of all items in your inventory to 0 (it dos not affect disabled items - to make all markers opaque on map again use `Reset markers now` option).
-- `Highlight low amount items` highlight the lowest amount of items in each set, depends on average amount of the rest items in this set.
-  - `Highlight style` allows you to set highlight style on 'animated blinking' or 'static' stroke around the marker.
+- `Ativar inventário no popup` permite que você gerencie o inventário no popup do marcador.
+- `Modificar itens no menu atualiza o inventário` clicar em um item no menu adiciona/remove o item do inventário.
+- `Redefinir coleção atualiza o inventário` permite que você defina se o botão de redefinir da coleção afeta a quantidade de itens no inventário. (Não recomendado - use o botão `Vender`).
+- `Ativar automaticamente itens vendidos` depois de usar o botão `Vender`, mostra no mapa todos os itens com quantidade 0 automaticamente.
+- `Quant. máx. de itens` permite que você defina um limite máximo para os itens.
+- `Quant. máx de flores` permite que você defina um limite máximo apenas para as flores, independente da `Quant. máx. de itens`.
+- `Redefinir inventário diariamente` redefine seu inventário às 00:00 UTC quando os ciclos são modificados.
+- `Ativar opções avançadas de inventário` permite que você ative mais opções (em cada submenu) para gerenciar seu inventário.
+  - `Desativar coletado` (no submenu da coleção) remove do mapa todos os itens que você já tenha no seu inventário.
+  - `Coletar todos` (no submenu da coleção) permite aumentar a quantidade de toda a coleção em 1.
+- `Limpar inventário` define a quantidade de todos os itens em seu inventário para 0 (não afeta itens desativados - para ativar todos os marcadores novamente, use a opção `Redefinir marcadores agora`).
+- Destacar com baixa quantidade` destaca itens com poucas unidades de cada coleção, baseado na quantidade média no outros itens dessa coleção.
+  - `Estilo do destaque` permite que você defina um estilo de destaque, 'Animado' ou 'Estático ' ao redor do marcador.
 
 
 > ![Inventory-menu](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki/en/manage-inventory.png)
