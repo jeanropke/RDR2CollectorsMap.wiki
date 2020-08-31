@@ -12,7 +12,6 @@ Esse guia vai te ajudar a entender _quando_ você pode encontrar, _o que_ e _ond
 
 ### Cores dos Marcadores:
 
-**Cores dos Marcadores:**
 - Marcador azul claro: coleção do Ciclo 1.
 - Marcador laranja: coleção do Ciclo 2.
 - Marcador rosa: coleção do Ciclo 3.
