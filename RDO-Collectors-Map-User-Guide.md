@@ -1,11 +1,21 @@
 ### _Welcome to the unofficial Red Dead Online Collector's Map and official User Guide!_
 
-_Written by Rakmarok, updated by Senexis (2020.01.06) and Michal__d (2020.07.19)_
+_Written by Rakmarok, updated by Senexis (2020.01.06) and Michal__d (2020.09.12)_
 
 This guide will help you understand _when_ you can find _what_ and _where_, as well as basic understanding of all functions the map is able to perform.
 
 **Find the map here: https://jeanropke.github.io/RDR2CollectorsMap/**
 
+
+***
+
+### Cycles:
+
+Cycle is the pattern of placing items on the map. Map has 6 different cycles for each category.
+Every category can be in different cycle (cycles are semi-random).
+Items belonging to the same category always are in the same cycle (cards, jewelry, fossils)
+Cycles change every day at 00:00 UTC time.
+Map is updated every day and cycles should be always correct.
 
 ***
 
@@ -207,6 +217,7 @@ Randomized items (unavailable in current cycle) has red exclamation mark on item
   - `Weekly set` shows only items belongs to Madam Nazar weekly collection set.
   - `Important items` shows only items marked earlier as important.
   - `Only static` shows only static items. No random spot on the map.
+  - `Hide no ingredients flowers` hides all flowers except `Agarita` and `Creek Plum` and shows all other non-flowers markers.
 - `Reset markers daily` will automatically show all markers you hid before the daily reset. It also includes an option to show them manually, using `Reset`. All markers reset at 00:00 UTC.
 - `Reset markers now` allows you to reset all markers manually.
 - `Clear important markers` allows you to remove highlight from all important markers.
