@@ -152,6 +152,7 @@ percent of collected items:
 
 > **Weekly set**:
 - Shows you 3 items you can sell to Madam Nazar at a special price:
+  - If map inventory is enabled you can sell weekly items clicking `sell` button on the right of the set price.
 
 On top of the menu:
 > ![Weekly set](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki/en/Weekly-set.png)

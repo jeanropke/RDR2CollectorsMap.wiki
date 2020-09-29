@@ -96,16 +96,16 @@ Some items from categories like jewelry or heirlooms are not random. You can fin
 |:---|---:|
 | Boar Bristle Brush | 1, 2, 3, 4, 5, 6 |
 | Boxwood Comb | 1, 2, 3, 4, 5, 6 |
-| Carved Wooden Hairpin | - |
+| Carved Wooden Hairpin | 1, 2, 3 |
 | Cherrywood Comb | 1, 2, 3, 4, 5, 6 |
 | Ebony Hairbrush | 1, 2, 3, 4, 5, 6 |
 | Ebony Hairpin | 3, 5 |
 | Goat Hair Brush | 1, 2, 3, 4, 5, 6 |
 | Horse Hair Brush | 1, 2, 3, 4, 5, 6 |
 | Ivory Comb | 1, 2, 3, 4, 5, 6 |
-| Ivory Hairpin | 1, 2, 4, 6 |
-| Jade Hairpin | 1, 4 |
-| Metal Hairpin | - |
+| Ivory Hairpin | 1, 2, 3, 4, 6 |
+| Jade Hairpin | 1, 2. 3, 4 |
+| Metal Hairpin | 1, 2, 3 |
 | New Guinea Rosewood Hairbrush | 1, 2, 3, 4, 5, 6 |
 | Rosewood Hairbrush | 1, 2, 3, 4, 5, 6 |
 | Tortoiseshell Comb | 1, 2, 3, 4, 5, 6 |
