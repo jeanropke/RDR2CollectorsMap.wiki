@@ -33,7 +33,7 @@ All other sets, **Cards, Bottles, Eggs, and Flowers haven't changed in the updat
 Some items from categories like jewelry or heirlooms are not random. You can find exact item you need in some specific cycles. This tables shows in which cycle you can find what you need:
 
 
-| Bracelets | Available in cycles: |
+| Bracelets: | Available in cycles: |
 |:---|---:|
 | Abello Ruby Bangle Bracelet | 1, 3, 5 |
 | Durant Pearl Bracelet | 1, 2, 3, 6 |
@@ -46,23 +46,23 @@ Some items from categories like jewelry or heirlooms are not random. You can fin
 
 <br>
 
-| Earrings | Available in cycles: |
+| Earrings: | Available in cycles: |
 |:---|---:|
 | Beauchene Ruby Earrings | - |
 | Calumet Turquoise Earrings | 3, 4 |
-| Duchess Emerald Earrings | 2 |
-| Emmeline Coral Earrings | - |
+| Duchess Emerald Earrings | 2, 3 |
+| Emmeline Coral Earrings | 3 |
 | Endicott Diamond Earrings | - |
 | Harford Garnet Earrings | 3 |
-| Josephine Pearl Earrings | 1, 5 |
+| Josephine Pearl Earrings | 1, 2, 5 |
 | Orchidee Diamond Earrings | 2 |
-| Royal Victoria Diamond Earrings | - |
-| Sterling Tooth Earrings | - |
-| Ursula Citrine Earrings | - |
+| Royal Victoria Diamond Earrings | 2 |
+| Sterling Tooth Earrings | 1 |
+| Ursula Citrine Earrings | 1 |
 
 <br>
 
-| Necklaces | Available in cycles: |
+| Necklaces: | Available in cycles: |
 |:---|---:|
 | Ainsworth Cross Necklace | 1, 3, 4 |
 | Blakely Miniature Necklace | 1, 2, 6 |
@@ -76,35 +76,35 @@ Some items from categories like jewelry or heirlooms are not random. You can fin
 
 <br>
 
-| Rings | Available in cycles: |
+| Rings: | Available in cycles: |
 |:---|---:|
 | Aubrey Onyx Ring | 2, 6 |
-| Banais Topaz Ring | 2, 3, 4, 6 |
+| Banais Topaz Ring | 1, 2, 3, 4, 6 |
 | Beaulieux Diamond Ring | 2, 3, 4 |
 | Bonnard Pearl Ring | 1, 3, 5 |
 | Bosque Emerald Ring | - |
-| Harland Coral Ring | 2 |
-| Magnate Turquoise Ring | 1, 3, 5 |
-| Pilgrim Moonstone Ring | 2, 6 |
+| Harland Coral Ring | 2, 3 |
+| Magnate Turquoise Ring | 1, 2, 3, 5 |
+| Pilgrim Moonstone Ring | 1, 2, 6 |
 | Sackville Diamond Ring | 2, 3, 4 |
-| Thorburn Turquoise Ring | 3, 4 |
-| Yates Diamond Ring | 2, 6 |
+| Thorburn Turquoise Ring | 2, 3, 4 |
+| Yates Diamond Ring | 2, 3, 6 |
 
 <br>
 
-| Heirlooms | Available in cycles: |
+| Heirlooms: | Available in cycles: |
 |:---|---:|
 | Boar Bristle Brush | 1, 2, 3, 4, 5, 6 |
 | Boxwood Comb | 1, 2, 3, 4, 5, 6 |
 | Carved Wooden Hairpin | 1, 2, 3 |
 | Cherrywood Comb | 1, 2, 3, 4, 5, 6 |
 | Ebony Hairbrush | 1, 2, 3, 4, 5, 6 |
-| Ebony Hairpin | 3, 5 |
+| Ebony Hairpin | 1, 2, 3, 5 |
 | Goat Hair Brush | 1, 2, 3, 4, 5, 6 |
 | Horse Hair Brush | 1, 2, 3, 4, 5, 6 |
 | Ivory Comb | 1, 2, 3, 4, 5, 6 |
 | Ivory Hairpin | 1, 2, 3, 4, 6 |
-| Jade Hairpin | 1, 2. 3, 4 |
+| Jade Hairpin | 1, 2, 3, 4 |
 | Metal Hairpin | 1, 2, 3 |
 | New Guinea Rosewood Hairbrush | 1, 2, 3, 4, 5, 6 |
 | Rosewood Hairbrush | 1, 2, 3, 4, 5, 6 |

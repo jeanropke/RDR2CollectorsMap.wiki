@@ -17,15 +17,15 @@
 |:---|---:|
 | Beauchene Ruby Earrings | - |
 | Calumet Turquoise Earrings | 3, 4 |
-| Duchess Emerald Earrings | 2 |
-| Emmeline Coral Earrings | - |
+| Duchess Emerald Earrings | 2, 3 |
+| Emmeline Coral Earrings | 3 |
 | Endicott Diamond Earrings | - |
 | Harford Garnet Earrings | 3 |
-| Josephine Pearl Earrings | 1, 5 |
+| Josephine Pearl Earrings | 1, 2, 5 |
 | Orchidee Diamond Earrings | 2 |
-| Royal Victoria Diamond Earrings | - |
-| Sterling Tooth Earrings | - |
-| Ursula Citrine Earrings | - |
+| Royal Victoria Diamond Earrings | 2 |
+| Sterling Tooth Earrings | 1 |
+| Ursula Citrine Earrings | 1 |
 
 <br>
 
@@ -46,16 +46,16 @@
 | Rings: | Available in cycles: |
 |:---|---:|
 | Aubrey Onyx Ring | 2, 6 |
-| Banais Topaz Ring | 2, 3, 4, 6 |
+| Banais Topaz Ring | 1, 2, 3, 4, 6 |
 | Beaulieux Diamond Ring | 2, 3, 4 |
 | Bonnard Pearl Ring | 1, 3, 5 |
 | Bosque Emerald Ring | - |
-| Harland Coral Ring | 2 |
-| Magnate Turquoise Ring | 1, 3, 5 |
-| Pilgrim Moonstone Ring | 2, 6 |
+| Harland Coral Ring | 2, 3 |
+| Magnate Turquoise Ring | 1, 2, 3, 5 |
+| Pilgrim Moonstone Ring | 1, 2, 6 |
 | Sackville Diamond Ring | 2, 3, 4 |
-| Thorburn Turquoise Ring | 3, 4 |
-| Yates Diamond Ring | 2, 6 |
+| Thorburn Turquoise Ring | 2, 3, 4 |
+| Yates Diamond Ring | 2, 3, 6 |
 
 <br>
 
@@ -66,12 +66,12 @@
 | Carved Wooden Hairpin | 1, 2, 3 |
 | Cherrywood Comb | 1, 2, 3, 4, 5, 6 |
 | Ebony Hairbrush | 1, 2, 3, 4, 5, 6 |
-| Ebony Hairpin | 3, 5 |
+| Ebony Hairpin | 1, 2, 3, 5 |
 | Goat Hair Brush | 1, 2, 3, 4, 5, 6 |
 | Horse Hair Brush | 1, 2, 3, 4, 5, 6 |
 | Ivory Comb | 1, 2, 3, 4, 5, 6 |
 | Ivory Hairpin | 1, 2, 3, 4, 6 |
-| Jade Hairpin | 1, 2. 3, 4 |
+| Jade Hairpin | 1, 2, 3, 4 |
 | Metal Hairpin | 1, 2, 3 |
 | New Guinea Rosewood Hairbrush | 1, 2, 3, 4, 5, 6 |
 | Rosewood Hairbrush | 1, 2, 3, 4, 5, 6 |
