@@ -16,3 +16,4 @@
 ## Misc
 * **[Naturalist Update Changes](https://github.com/jeanropke/RDR2CollectorsMap/wiki/Naturalist-Update-Changes)**
 * **[Random Item Possible Loot](https://github.com/jeanropke/RDR2CollectorsMap/wiki/Random-Item-Possible-Loot)**
+* **[Lost Jewelry occurrence in specific cycles](https://github.com/jeanropke/RDR2CollectorsMap/wiki/Lost-Jewelry-occurrence)**
