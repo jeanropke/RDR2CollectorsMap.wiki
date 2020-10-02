@@ -1,4 +1,4 @@
-# Occurrence of lost jewelry and family heirlooms in specific cycles (1 - 6):
+# Occurrence of lost jewelry in specific cycles (1 - 6):
 
 | Bracelets: | Available in cycles: |
 |:---|---:|
@@ -56,26 +56,6 @@
 | Sackville Diamond Ring | 2, 3, 4 |
 | Thorburn Turquoise Ring | 2, 3, 4 |
 | Yates Diamond Ring | 2, 3, 6 |
-
-<br>
-
-| Heirlooms: | Available in cycles: |
-|:---|---:|
-| Boar Bristle Brush | 1, 2, 3, 4, 5, 6 |
-| Boxwood Comb | 1, 2, 3, 4, 5, 6 |
-| Carved Wooden Hairpin | 1, 2, 3 |
-| Cherrywood Comb | 1, 2, 3, 4, 5, 6 |
-| Ebony Hairbrush | 1, 2, 3, 4, 5, 6 |
-| Ebony Hairpin | 1, 2, 3, 5 |
-| Goat Hair Brush | 1, 2, 3, 4, 5, 6 |
-| Horse Hair Brush | 1, 2, 3, 4, 5, 6 |
-| Ivory Comb | 1, 2, 3, 4, 5, 6 |
-| Ivory Hairpin | 1, 2, 3, 4, 6 |
-| Jade Hairpin | 1, 2, 3, 4 |
-| Metal Hairpin | 1, 2, 3 |
-| New Guinea Rosewood Hairbrush | 1, 2, 3, 4, 5, 6 |
-| Rosewood Hairbrush | 1, 2, 3, 4, 5, 6 |
-| Tortoiseshell Comb | 1, 2, 3, 4, 5, 6 |
 
 
 Items that don't appear in any cycle are only available to pick up from appropriate random category spots or regular random spots.

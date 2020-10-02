@@ -89,27 +89,3 @@ Some items from categories like jewelry or heirlooms are not random. You can fin
 | Sackville Diamond Ring | 2, 3, 4 |
 | Thorburn Turquoise Ring | 2, 3, 4 |
 | Yates Diamond Ring | 2, 3, 6 |
-
-<br>
-
-| Heirlooms: | Available in cycles: |
-|:---|---:|
-| Boar Bristle Brush | 1, 2, 3, 4, 5, 6 |
-| Boxwood Comb | 1, 2, 3, 4, 5, 6 |
-| Carved Wooden Hairpin | 1, 2, 3 |
-| Cherrywood Comb | 1, 2, 3, 4, 5, 6 |
-| Ebony Hairbrush | 1, 2, 3, 4, 5, 6 |
-| Ebony Hairpin | 1, 2, 3, 5 |
-| Goat Hair Brush | 1, 2, 3, 4, 5, 6 |
-| Horse Hair Brush | 1, 2, 3, 4, 5, 6 |
-| Ivory Comb | 1, 2, 3, 4, 5, 6 |
-| Ivory Hairpin | 1, 2, 3, 4, 6 |
-| Jade Hairpin | 1, 2, 3, 4 |
-| Metal Hairpin | 1, 2, 3 |
-| New Guinea Rosewood Hairbrush | 1, 2, 3, 4, 5, 6 |
-| Rosewood Hairbrush | 1, 2, 3, 4, 5, 6 |
-| Tortoiseshell Comb | 1, 2, 3, 4, 5, 6 |
-
-
-Playing daily you still should be able to easily complete Bracelets and Necklaces sets.
-In case of Family heirlooms it also shouldn't be that hard because game drop that random items very often from random heirloom spots (20% probability).
