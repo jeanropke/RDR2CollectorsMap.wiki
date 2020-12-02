@@ -174,7 +174,8 @@ Inside the relevant item category:
 - Hover over on any setting (long press on mobile) to see help in menu.
 - Menu warnings:
   - Yellow exclamation mark indicates that this set is in the same cycle as yesterday. (In this case is 24 hours delay to pick up item again).
-  - Red highlight indicates that at least one item in this set is unable to pick up in this cycle.
+  - Red highlight indicates that at least one item in this set is unable to pick up in this cycle due to a game bug.
+  - Yellow highlight indicates that at least one item in this set is random, and doesn't have constant spawn point on the map in current cycle.
 ***
 
 > **Collectibles drop down menu**:
@@ -188,7 +189,7 @@ Inside the relevant item category:
 - Right-clicking on the item (long press on mobile) will mark it as important.
 
 Some items may be marked on light green or red color.
-Green color indicates item belonging to the Madam Nazar weekly collection. Red color indicates randomized item or bugged - impossible to pick up.
+Green color indicates item belonging to the Madam Nazar weekly collection. Red color indicates bugged item  - impossible to pick up.
 Randomized items (unavailable in current cycle) has red exclamation mark on item image in menu, and are permanently disabled.
 
 
@@ -203,8 +204,8 @@ Randomized items (unavailable in current cycle) has red exclamation mark on item
 > **Search**:
 
 - `Search` allows you to search collectibles by name. Separate items by `;`. (Example: flint arrowhead;obsidian arrowhead;ivory hairpin etc.)
-  - ![X clear](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/action_indicator_clear.png) on the right side allows you to clear search bar.
-  - ![X clear](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/action_indicator_copy.png) allows you to copy url address with your search query sting.
+  - ![X clear](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/action_indicator_clear.png) allows you to clear search bar.
+  - ![X copy](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/action_indicator_copy.png) allows you to copy url address with your search query sting.
 
 
 > **Settings**:
@@ -256,7 +257,6 @@ Randomized items (unavailable in current cycle) has red exclamation mark on item
 
 - `Enable inventory in popups` allows you to manage your inventory from marker popup.
 - `Toggling menu items updates inventory` clicking the item in menu will add/ remove item from the inventory.
-- `Collection reset updates inventory` allows you to set if collection reset button affects the amount of items in your inventory. (not recommended - use button `Sell`).
 - `Automatically enable sold items` after use `Sell` button it automatically shows again on the map all items with amount of 0 in your inventory.
 - `Item stack size` allows you to set your custom items stack size. (max inventory size).
 - `Flowers soft stack size` allows you to set your custom stack size only for flowers independent from `Item stack size`.
