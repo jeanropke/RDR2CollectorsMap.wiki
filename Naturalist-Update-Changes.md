@@ -29,9 +29,10 @@ Random dig spots were always random, unlike this change where they made previous
 ### What about the other sets?
 All other sets, **Cards, Bottles, Eggs, and Flowers haven't changed in the update**. This means the map will still be able to provide you with locations for those items.
 
-## When i can find item I need from jewelry and heirlooms?
+## When i can find item I need from lost jewelry?
 Some items from categories like jewelry or heirlooms are not random. You can find exact item you need in some specific cycles. This tables shows in which cycle you can find what you need:
 
+**To view current jewelry cycle scroll to `Customization` tab and check `Enable cycles display`.**
 
 | Bracelets | Available in cycles: |
 |:---|---:|

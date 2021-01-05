@@ -1,5 +1,7 @@
 # Occurrence of lost jewelry in specific cycles (1 - 6):
 
+**To view current jewelry cycle scroll to `Customization` tab and check `Enable cycles display`.**
+
 | Bracelets: | Available in cycles: |
 |:---|---:|
 | Abello Ruby Bangle Bracelet | 1, 3, 5 |
