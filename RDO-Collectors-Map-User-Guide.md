@@ -21,6 +21,19 @@ Map is updated every day and cycles should be always correct.
 
 ### Map Marker Colours:
 
+By category (default map setting):
+- Dark green: Fossils.
+- Dark red: American flowers.
+- Light blue: Tarot cards.
+- Yellow: Lost jewelry.
+- Brown: Alcohol bottles.
+- White: Bird eggs.
+- Purple: Arrowheads.
+- Pink: Family heirlooms.
+- Orange: Coins.
+- Light gray: Random spots.
+
+By cycle:
 - Light blue map markers: Cycle 1 collection.
 - Orange map markers: Cycle 2 collection.
 - Pink map markers: Cycle 3 collection.
@@ -140,9 +153,9 @@ percent of collected items:
 
 > **Collectibles**:
 
-- Date of the last map update (note that it is UTC time).
+- Date of the last map update (note that it is UTC/GMT time).
 - Amount of collected items (for current day).
-- Value of all collected items and sets (counter automatically indicates full sets) (this value does not contain weekly set price).
+- Value of all collected items and sets (counter automatically indicates full sets) (this value does not contain weekly set price and weekly bonuses).
 
 
 > ![Menu big](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/wiki/en/Side-bar-header.png)
@@ -188,8 +201,9 @@ Inside the relevant item category:
 - This has the same effect as using `Remove/add from map` directly on the map; lowering their opacity and excluding them from the dynamic route. Click/tap again to reactivate them.
 - Right-clicking on the item (long press on mobile) will mark it as important.
 
-Some items may be marked on light green or red color.
-Green color indicates item belonging to the Madam Nazar weekly collection. Red color indicates bugged item  - impossible to pick up.
+Green color indicates item belonging to the Madam Nazar weekly collection.
+Red color indicates bugged item  - impossible to pick up due to a game bug.
+Red question mark indicates random item (this item does not have constant spawn point in current cycle, and there is no way to predict where this item spawn)
 Randomized items (unavailable in current cycle) has red exclamation mark on item image in menu, and are permanently disabled.
 
 
@@ -234,23 +248,29 @@ Randomized items (unavailable in current cycle) has red exclamation mark on item
 
 > **Customization**:
 
-- `Overlay opacity` allows you to change default opacity of building interiors, caves...
-- `Marker size` allows you to set your custom marker size (useful with high DPI or small screens).
-- `Marker opacity` allows you to set your custom default opacity for the marker (disabled items will have 1/3 of base opacity).
+- `Sort items alphabetically` allows you to sort items same as in game menu order or alphabetically.
 - `Item marker colors` allows you to set different color variations for the markers:
   - `By cycle` - marker colors depends on cycle,
   - `By category` - marker colors depends on marker category,
   - `Auto orange/ darkblue` - marker colors depends on map mode (light/ dark),
   - Other colors allows you to set all markers in one color (except weekly set items),
+- `Overlay opacity` allows you to change default opacity of building interiors, caves...
+- `Marker size` allows you to set your custom marker size (useful with high DPI or small screens).
+- `Marker opacity` allows you to set your custom default opacity for the marker (disabled items will have 1/3 of base opacity).
 - `Marker cluster` allows you to move a bit markers that are very close each other and hard to click.
 - `Markers shadows enabled` allows you to enable/ disable marker shadow. (It may increase map performance on slower PCs).
 - `Marker popups enabled` allows you to decide if clicking on the marker will hide it or open the popup. (Right clicking on the marker will always hide it).
-- `Sort items alphabetically` allows you to sort items same as in game menu order or alphabetically.
+- `Open marker popups on hover` allows you open marker popup without clicking on the marker.
+- `Legendary animal background enabled` allows you turn on/off yellow circle with animal image behind the icons.
+- `Legendary animal marker type` allows you to chose animal heads or paw prints as spawn icon.
+- `Legendary animal marker` allows you to adjust size of legendary animal spawn icon.
 - `Double click to zoom in` allows you to zoom double clicking in any place on the map. Useful with touch screens.
-- `Clock in 24-hours format` allows you to change format of displayed game time.
 - `Show help on hover` open/ hide popup with help on the bottom of menu.
+- `Enable cycles display` shows cycle number on the right side of each item category.
 - `Enable manual cycle input` allows you to set your custom cycle for each item category (it is not necessary, map is updated automatically).
 - `Show coordinates on click` will show the coordinates of your current click point on the bottom of the map. Great for reporting items or correcting their positions!
+- `Clock in 24-hours format` allows you to change format of displayed game time.
+- `Time zone offset` allows you to adjust map clock (If your device time and time-zone are correct it should be set always on `0`).
 
 
 > **Inventory**: (Available after click `Enable inventory` in `Customization` tab):
