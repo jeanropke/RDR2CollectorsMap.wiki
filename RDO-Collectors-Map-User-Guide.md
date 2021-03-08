@@ -142,7 +142,7 @@ percent of collected items:
 - `Copy marker link` allows you to copy marker url. If you paste this url to the browser, map automatically show your corresponding marker.
 - `Video` link to the video where you can see exact item location.
 - `Mark as important` allows you to highlight item on the map and in menu.
-- Underneath will be tool image that is needed if applicable:
+- Underneath is tool image that is required to pick up the item (if applicable):
   - ![shovel](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/shovel.png) - shovel,
   - ![metal-detector](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/magnet.png) - metal detector,
 - `Remove/add from map` lowers the opacity of the map marker and removes it from the dynamic route, helping you to keep track of already collected items. You can add them back anytime by clicking/tapping it again.
@@ -225,7 +225,8 @@ Randomized items (unavailable in current cycle) has red exclamation mark on item
 > **Settings**:
 
 - `Language` allows you to change map language. (Help us by translating on [Crowdin](https://crowdin.com/project/rdr2collectorsmap)).
-- `Tool type` allows you to only show map markers that require a specific tool or tool set to collect the item.
+- `Tooltips for map items` toggle displaying popups with item name on hover above the marker.
+- `Tool type` allows you to show only markers that require a specific tool or tool set to collect the item.
 - `Filter markers` allows you to filter markers based on certain criteria:
   - `None` filter is disabled and shows all markers on the map.
   - `Moonshiner` shows only items used in moonshine production.
@@ -234,6 +235,8 @@ Randomized items (unavailable in current cycle) has red exclamation mark on item
   - `Important items` shows only items marked earlier as important.
   - `Only static` shows only static items. No random spot on the map.
   - `Hide no ingredients flowers` hides all flowers except `Agarita` and `Creek Plum` and shows all other non-flowers markers.
+  - `Only low inventory items` shows only items with amount lower than X in your inventory. (Inventory must be enabled to view this option)
+- `Show only items with amount lower than` allows you to set max mount of items in your inventory considered as low value. (Visible only when `Filter markers` is set to `Only low inventory items`)
 - `Reset markers daily` will automatically show all markers you hid before the daily reset. It also includes an option to show them manually, using `Reset`. All markers reset at 00:00 UTC.
 - `Reset markers now` allows you to reset all markers manually.
 - `Clear important markers` allows you to remove highlight from all important markers.
@@ -252,8 +255,10 @@ Randomized items (unavailable in current cycle) has red exclamation mark on item
 - `Item marker colors` allows you to set different color variations for the markers:
   - `By cycle` - marker colors depends on cycle,
   - `By category` - marker colors depends on marker category,
+  - `Custom` - custom user color for each category,
   - `Auto orange/ darkblue` - marker colors depends on map mode (light/ dark),
   - Other colors allows you to set all markers in one color (except weekly set items),
+- `Set custom markers colors` allows you to set custom color for each item category. (Option visible only when `Item marker colors` is set to `Custom`)
 - `Overlay opacity` allows you to change default opacity of building interiors, caves...
 - `Marker size` allows you to set your custom marker size (useful with high DPI or small screens).
 - `Marker opacity` allows you to set your custom default opacity for the marker (disabled items will have 1/3 of base opacity).
