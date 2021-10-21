@@ -178,34 +178,34 @@ Below you'll find a list of items with the percentages for every loot pool descr
 
 | Item | Chance |
 |:---|---:|
-| **Arrowheads (Common)** | **25.00%** |
+| **Arrowheads (Common)** | **25%** |
 | Chipped Arrowhead | 5.00% |
 | Crude Arrowhead | 5.00% |
 | Raw Arrowhead | 5.00% |
 | Rough Arrowhead | 5.00% |
 | Splintered Arrowhead | 5.00% |
-| **Arrowheads (Uncommon)** | **20.00%** |
+| **Arrowheads (Uncommon)** | **20%** |
 | Bone Arrowhead | 5.00% |
 | Feldspar Arrowhead | 5.00% |
 | Flint Arrowhead | 5.00% |
 | Slate Arrowhead | 5.00% |
-| **Arrowheads (Rare)** | **10.00%** |
+| **Arrowheads (Rare)** | **10%** |
 | Agate Arrowhead | 3.50% |
 | Obsidian Arrowhead | 3.50% |
 | Quartz Arrowhead | 3.00% |
-| **Coins (Common)** | **20.00%** |
+| **Coins (Common)** | **20%** |
 | 1792 Quarter Coin | 4.00% |
 | 1792 Nickel Coin | 4.00% |
 | 1789 Penny Coin | 4.00% |
 | 1795 Half Eagle Coin | 4.00% |
 | 1796 Halfpenny Coin | 4.00% |
-| **Coins (Uncommon)** | **15.00%** |
+| **Coins (Uncommon)** | **15%** |
 | 1787 One Cent Token Coin | 3.00% |
 | 1794 Silver Dollar Coin | 3.00% |
 | 1798 Draped Bust Silver Dollar Coin | 3.00% |
 | 1800 Five Dollar Bechtler Coin | 3.00% |
 | 1800 Half Dime Coin | 3.00% |
-| **Coins (Rare)** | **10.00%** |
+| **Coins (Rare)** | **10%** |
 | 1700 New Yorke Token Coin | 2.00% |
 | 1797 Gold Eagle Coin | 2.00% |
 | 1792 Liberty Quarter Coin | 2.00% |
@@ -303,36 +303,36 @@ Below you'll find a list of items with the percentages for every loot pool descr
 | Item | Chance |
 |:---|---:|
 | **Arrowheads - Common** | **60%** |
-| Chipped Arrowhead | 12% |
-| Crude Arrowhead | 12% |
-| Raw Arrowhead | 12% |
-| Rough Arrowhead | 12% |
-| Splintered Arrowhead | 12% |
+| Chipped Arrowhead | 12.00% |
+| Crude Arrowhead | 12.00% |
+| Raw Arrowhead | 12.00% |
+| Rough Arrowhead | 12.00% |
+| Splintered Arrowhead | 12.00% |
 | **Arrowheads - Uncommon** | **30%** |
-| Bone Arrowhead | 7.5% |
-| Feldspar Arrowhead | 7.5% |
-| Flint Arrowhead | 7.5% |
-| Slate Arrowhead | 7.5% |
+| Bone Arrowhead | 7.50% |
+| Feldspar Arrowhead | 7.50% |
+| Flint Arrowhead | 7.50% |
+| Slate Arrowhead | 7.50% |
 | **Arrowheads - Rare** | **10%** |
-| Agate Arrowhead | 3.5% |
-| Obsidian Arrowhead | 3.5% |
-| Quartz Arrowhead | 3% |
+| Agate Arrowhead | 3.50% |
+| Obsidian Arrowhead | 3.50% |
+| Quartz Arrowhead | 3.00% |
 
 ### ![shovel](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/shovel.png) (Shovel Only):
 
 | Item | Chance |
 |:---|---:|
 | Arrowheads - Common | 70% |
-| Chipped Arrowhead | 14% |
-| Crude Arrowhead | 14% |
-| Raw Arrowhead | 14% |
-| Rough Arrowhead | 14% |
-| Splintered Arrowhead | 14% |
+| Chipped Arrowhead | 14.00% |
+| Crude Arrowhead | 14.00% |
+| Raw Arrowhead | 14.00% |
+| Rough Arrowhead | 14.00% |
+| Splintered Arrowhead | 14.00% |
 | Arrowheads - Uncommon | 30% |
-| Bone Arrowhead | 7.5% |
-| Feldspar Arrowhead | 7.5% |
-| Flint Arrowhead | 7.5% |
-| Slate Arrowhead | 7.5% |
+| Bone Arrowhead | 7.50% |
+| Feldspar Arrowhead | 7.50% |
+| Flint Arrowhead | 7.50% |
+| Slate Arrowhead | 7.50% |
 
 <br>
 <br>
@@ -346,13 +346,13 @@ Below you'll find a list of items with the percentages for every loot pool descr
 | Item | Chance |
 |:---|---:|
 | **Fossils - Coastal** | **75%** |
-| Agatized Coral Fossil | 11% |
-| Bivalve Fossil | 11% |
-| Brachiopod Fossil | 11% |
-| Cephalopod Fossil | 11% |
-| Neospirifer Fossil | 11% |
-| Petoskey Stone Fossil | 11% |
-| Common Petrified Wood Fossil | 11% |
+| Agatized Coral Fossil | 11.00% |
+| Bivalve Fossil | 11.00% |
+| Brachiopod Fossil | 11.00% |
+| Cephalopod Fossil | 11.00% |
+| Neospirifer Fossil | 11.00% |
+| Petoskey Stone Fossil | 11.00% |
+| Common Petrified Wood Fossil | 11.00% |
 | **Fossils - Oceanic** | **25%** |
 | Rainbow Petrified Wood Fossil | 3.50% |
 | Sea Lily Fossil | 3.50% |
