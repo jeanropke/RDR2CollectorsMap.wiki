@@ -7,9 +7,9 @@ On July 28th 2020, Rockstar released a new update that made some changes to the 
 In the update, Rockstar added a new collectibles set; the Fossils. Currently, these collectibles are PlayStation 4 exclusive content and will be coming to other platforms at some point. All these collectibles will be added to the map soon, though they are randomized (see below for what this means).
 
 ## Randomization
-In the update, Rockstar made changes to the collectible spots to make them less predictable. Unlike a cycle change which we can update easily daily, this is a more complicated change that prevents anyone from using a map to rush to a specific spot and gather a specific collectible they need. In other words, what item you get from a spot will be completely random with no way to tell which item you're going to get, other than the loot tables.
+In the update, Rockstar made changes to the collectible spots to make them less predictable. Unlike a cycle change which we can update easily daily, this is a more complicated change that prevents anyone from using a map to rush to a specific spot and gather a specific collectible they need. In other words, what item you get from a spot will be completely random with no way to tell which item you're going to get, other than the loot tables. If two people were digging in the same spot, they will get 2 different items.
 
-This change has been made for **Arrowheads, Coins, most Jewelry, some Heirlooms and the new Fossil sets**. These being the best sets in terms of rewards is annoying, but also probably the reason why the changed the Collector role to now be this way.
+This change has been made for **Arrowheads, Coins, most Jewelry and the new Fossil sets**. These being the best sets in terms of rewards is annoying, but also probably the reason why the changed the Collector role to now be this way.
 
 ### So, what does this mean? Give me a TL;DR.
 This all means that you will not be able to easily complete the above sets every day anymore. Instead, what collectible you get will be luck-based. However, if you go to a spot where a coin was in the past, you will still get a coin, just not the specific coin you're looking for.
@@ -30,7 +30,7 @@ Random dig spots were always random, unlike this change where they made previous
 All other sets, **Cards, Bottles, Eggs, and Flowers haven't changed in the update**. This means the map will still be able to provide you with locations for those items.
 
 ## When i can find item I need from lost jewelry?
-Some items from categories like jewelry or heirlooms are not random. You can find exact item you need in some specific cycles. This tables shows in which cycle you can find what you need:
+Some items from categories like jewelry are not random. You can find exact item you need in some specific cycles. This tables shows in which cycle you can find what you need:
 
 **To view current jewelry cycle scroll to `Customization` tab and check `Enable cycles display`.**
 
