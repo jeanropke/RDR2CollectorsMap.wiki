@@ -3,9 +3,9 @@ This page lists all of the possible chances a random item location can spawn. Wh
 
 * **Mound** - This loot pool is used when you dig up a mound of dirt with a shovel only.
 * **Shallow** - This loot pool is used when you dig up an item after using a metal detector.
-* **Box** - This loot pool is used when you dig up a box which contains an item after using a metal detector.
+* **Chest** - This loot pool is used when you dig up a chest which contains an item after using a metal detector.
 
-When your character goes to dig up an item, you can look for what they dig up. If you missed it, you'll still be able to see either a metal box or a small pile of dirt after using the metal detector. You can find the 3 lists of possible items for each of these loot pools.
+When your character goes to dig up an item, you can look for what they dig up. If you missed it, you'll still be able to see either a metal chest or a small pile of dirt after using the metal detector. You can find the 3 lists of possible items for each of these loot pools.
 
 ## Loot pools
 Below you'll find a list of items with the percentages for every loot pool described above.
@@ -84,7 +84,7 @@ Below you'll find a list of items with the percentages for every loot pool descr
 | Jade Hairpin Heirloom | 6.00% |
 | Metal Hairpin Heirloom | 6.00% |
 
-### Box:
+### Chest:
 
 ![metal-detector](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/magnet.png) + ![shovel](https://raw.githubusercontent.com/jeanropke/RDR2CollectorsMap/master/assets/images/shovel.png) (Metal detector + Shovel)
 
